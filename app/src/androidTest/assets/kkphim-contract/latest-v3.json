@@ -1,0 +1,1304 @@
+{
+  "status": true,
+  "msg": "done",
+  "items": [
+    {
+      "tmdb": {
+        "id": "220542",
+        "type": "tv",
+        "season": 3,
+        "vote_average": 8.6,
+        "vote_count": 651
+      },
+      "imdb": {
+        "id": "tt26743760",
+        "vote_average": 8.6,
+        "vote_count": 22416
+      },
+      "modified": {
+        "time": "2026-12-09T20:46:57.000Z"
+      },
+      "_id": "f1866ba310e552c4ce66dabd2a92617b",
+      "name": "Dược Sư Tự Sự (Phần 3)",
+      "slug": "duoc-su-tu-su-phan-3",
+      "origin_name": "The Apothecary Diaries (Season 3)",
+      "type": "hoathinh",
+      "poster_url": "https://phimimg.com/uploads/movies/20261004/duoc-su-tu-su-phan-3-poster.webp",
+      "thumb_url": "https://phimimg.com/uploads/movies/20261004/duoc-su-tu-su-phan-3-thumb.webp",
+      "sub_docquyen": false,
+      "time": "23 phút/tập",
+      "episode_current": "Tập 9",
+      "quality": "FHD",
+      "lang": "Vietsub",
+      "year": 2026,
+      "category": [
+        {
+          "id": "d9983d88d8929b1d9f767884e2999e27",
+          "name": "Hoạt Hình",
+          "slug": "hoat-hinh"
+        },
+        {
+          "id": "37a7b38b6184a5ebd3c43015aa20709d",
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "id": "2fb53017b3be83cd754a08adab3e916c",
+          "name": "Bí Ẩn",
+          "slug": "bi-an"
+        },
+        {
+          "id": "a7b065b92ad356387ef2e075dee66529",
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "country": [
+        {
+          "id": "d4097fbffa8f7149a61281437171eb83",
+          "name": "Nhật Bản",
+          "slug": "nhat-ban"
+        }
+      ]
+    },
+    {
+      "tmdb": {
+        "id": "1594516",
+        "type": "movie",
+        "season": null,
+        "vote_average": 7.4,
+        "vote_count": 48
+      },
+      "imdb": {
+        "id": "tt39126701",
+        "vote_average": 0,
+        "vote_count": 0
+      },
+      "modified": {
+        "time": "2026-12-09T20:03:43.000Z"
+      },
+      "_id": "64e4ea977587fbe0d93fe8acaaa551dd",
+      "name": "Kỳ nghỉ mãi mãi về sau: Điều ước tại Disney World thành hiện thực",
+      "slug": "ky-nghi-mai-mai-ve-sau-dieu-uoc-tai-disney-world-thanh-hien-thuc",
+      "origin_name": "Holiday Ever After: A Disney World Wish Come True",
+      "type": "single",
+      "poster_url": "https://phimimg.com/uploads/movies/20261209/holiday-ever-after-a-disney-world-wish-come-true-poster-2.webp",
+      "thumb_url": "https://phimimg.com/uploads/movies/20261209/holiday-ever-after-a-disney-world-wish-come-true-thumb-2.webp",
+      "sub_docquyen": false,
+      "time": "85 phút",
+      "episode_current": "Full",
+      "quality": "FHD",
+      "lang": "Vietsub",
+      "year": 2026,
+      "category": [
+        {
+          "id": "bb2b4b030608ca5984c8dd0770f5b40b",
+          "name": "Tình Cảm",
+          "slug": "tinh-cam"
+        },
+        {
+          "id": "ba6fd52e5a3aca80eaaf1a3b50a182db",
+          "name": "Hài Hước",
+          "slug": "hai-huoc"
+        },
+        {
+          "id": "63455c9abb9236828a27c0589a587cd9",
+          "name": "TV Shows",
+          "slug": "tv-shows"
+        }
+      ],
+      "country": [
+        {
+          "id": "233f07690ce8b3c817f2ce39255da545",
+          "name": "Mỹ",
+          "slug": "my"
+        }
+      ]
+    },
+    {
+      "tmdb": {
+        "id": "126437",
+        "type": "tv",
+        "season": 2,
+        "vote_average": 7.8,
+        "vote_count": 70
+      },
+      "imdb": {
+        "id": "tt15792808",
+        "vote_average": 8.1,
+        "vote_count": 4670
+      },
+      "modified": {
+        "time": "2026-12-09T13:15:51.000Z"
+      },
+      "_id": "448a022e1226ff9f901e6d1248bc3cb1",
+      "name": "Ao Ashi: Tân Binh Sân Cỏ / Thiên Tài Bóng Đá Ashito (Phần 2)",
+      "slug": "ao-ashi-tan-binh-san-co-thien-tai-bong-da-ashito-phan-2",
+      "origin_name": "Aoashi (Season 2)",
+      "type": "hoathinh",
+      "poster_url": "https://phimimg.com/uploads/movies/20261005/ao-ashi-tan-binh-san-co-phan-2-poster.webp",
+      "thumb_url": "https://phimimg.com/uploads/movies/20261005/ao-ashi-tan-binh-san-co-phan-2-thumb.webp",
+      "sub_docquyen": false,
+      "time": "24 phút/tập",
+      "episode_current": "Tập 10",
+      "quality": "FHD",
+      "lang": "Vietsub",
+      "year": 2026,
+      "category": [
+        {
+          "id": "d9983d88d8929b1d9f767884e2999e27",
+          "name": "Hoạt Hình",
+          "slug": "hoat-hinh"
+        },
+        {
+          "id": "37a7b38b6184a5ebd3c43015aa20709d",
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "id": "a7b065b92ad356387ef2e075dee66529",
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "country": [
+        {
+          "id": "d4097fbffa8f7149a61281437171eb83",
+          "name": "Nhật Bản",
+          "slug": "nhat-ban"
+        }
+      ]
+    },
+    {
+      "tmdb": {
+        "id": "256711",
+        "type": "tv",
+        "season": 1,
+        "vote_average": 7.5,
+        "vote_count": 40
+      },
+      "imdb": {
+        "id": "tt6151526",
+        "vote_average": 6.6,
+        "vote_count": 1588
+      },
+      "modified": {
+        "time": "2026-12-07T06:53:15.000Z"
+      },
+      "_id": "d29359fdfc4921dc7f4d642eba549705",
+      "name": "Kẻ Tạo Mưa",
+      "slug": "ke-tao-mua",
+      "origin_name": "The Rainmaker",
+      "type": "series",
+      "poster_url": "https://phimimg.com/upload/vod/20250817-1/f7ee0ea91cc73cbdeb8de822128fe048.jpg",
+      "thumb_url": "https://phimimg.com/upload/vod/20250817-1/a733015464129847b78b3e33bee338d5.jpg",
+      "sub_docquyen": false,
+      "time": "42 phút/tập",
+      "episode_current": "Tập 18",
+      "quality": "FHD",
+      "lang": "Vietsub",
+      "year": 2025,
+      "category": [
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich",
+          "id": "37a7b38b6184a5ebd3c43015aa20709d"
+        },
+        {
+          "name": "Bí Ẩn",
+          "slug": "bi-an",
+          "id": "2fb53017b3be83cd754a08adab3e916c"
+        },
+        {
+          "name": "Tâm Lý",
+          "slug": "tam-ly",
+          "id": "a7b065b92ad356387ef2e075dee66529"
+        }
+      ],
+      "country": [
+        {
+          "name": "Âu Mỹ",
+          "slug": "au-my",
+          "id": "74d9fa92f4dea9ecea8fc2233dc7921a"
+        }
+      ]
+    },
+    {
+      "tmdb": {
+        "id": "297903",
+        "type": "tv",
+        "season": 1,
+        "vote_average": 0,
+        "vote_count": 0
+      },
+      "imdb": {
+        "id": "tt39181351",
+        "vote_average": 0,
+        "vote_count": 0
+      },
+      "modified": {
+        "time": "2026-12-07T01:05:55.000Z"
+      },
+      "_id": "73f8ce91629a92eb7ba650c2567b2d7d",
+      "name": "Psyren",
+      "slug": "psyren",
+      "origin_name": "PSYREN",
+      "type": "hoathinh",
+      "poster_url": "https://phimimg.com/uploads/movies/20261006/psyren-poster.webp",
+      "thumb_url": "https://phimimg.com/uploads/movies/20261006/psyren-thumb.webp",
+      "sub_docquyen": false,
+      "time": "22 phút/tập",
+      "episode_current": "Tập 7",
+      "quality": "FHD",
+      "lang": "Vietsub",
+      "year": 2026,
+      "category": [
+        {
+          "id": "9822be111d2ccc29c7172c78b8af8ff5",
+          "name": "Hành Động",
+          "slug": "hanh-dong"
+        },
+        {
+          "id": "66c78b23908113d478d8d85390a244b4",
+          "name": "Phiêu Lưu",
+          "slug": "phieu-luu"
+        },
+        {
+          "id": "0bcf4077916678de9b48c89221fcf8ae",
+          "name": "Khoa Học",
+          "slug": "khoa-hoc"
+        },
+        {
+          "id": "68564911f00849030f9c9c144ea1b931",
+          "name": "Viễn Tưởng",
+          "slug": "vien-tuong"
+        },
+        {
+          "id": "d9983d88d8929b1d9f767884e2999e27",
+          "name": "Hoạt Hình",
+          "slug": "hoat-hinh"
+        }
+      ],
+      "country": [
+        {
+          "id": "d4097fbffa8f7149a61281437171eb83",
+          "name": "Nhật Bản",
+          "slug": "nhat-ban"
+        }
+      ]
+    },
+    {
+      "tmdb": {
+        "id": "1616675",
+        "type": "movie",
+        "season": null,
+        "vote_average": 7,
+        "vote_count": 4
+      },
+      "imdb": {
+        "id": "tt39370903",
+        "vote_average": 0,
+        "vote_count": 0
+      },
+      "modified": {
+        "time": "2026-12-07T00:43:59.000Z"
+      },
+      "_id": "6316cec37bc868d4c57b87b34961a14f",
+      "name": "Secrets",
+      "slug": "secrets",
+      "origin_name": "Secrets",
+      "type": "single",
+      "poster_url": "https://phimimg.com/uploads/movies/20261205/secrets-poster-2.webp",
+      "thumb_url": "https://phimimg.com/uploads/movies/20261205/secrets-thumb-2.webp",
+      "sub_docquyen": false,
+      "time": "129 phút",
+      "episode_current": "Hoàn Tất (1/1)",
+      "quality": "FHD",
+      "lang": "Vietsub",
+      "year": 2026,
+      "category": [
+        {
+          "id": "a7b065b92ad356387ef2e075dee66529",
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        },
+        {
+          "id": "37a7b38b6184a5ebd3c43015aa20709d",
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        }
+      ],
+      "country": [
+        {
+          "id": "4647d00cf81f8fb0ab80f753320d0fc9",
+          "name": "Indonesia",
+          "slug": "indonesia"
+        }
+      ]
+    },
+    {
+      "tmdb": {
+        "id": "1394740",
+        "type": "movie",
+        "season": null,
+        "vote_average": 6.6,
+        "vote_count": 7
+      },
+      "imdb": {
+        "id": "tt39233100",
+        "vote_average": 0,
+        "vote_count": 0
+      },
+      "modified": {
+        "time": "2026-12-07T00:35:12.000Z"
+      },
+      "_id": "a508429ca826d0c100cc1bedafca5516",
+      "name": "Thần Bịp: Bài Ca Của Quỷ Vương Beelzebub",
+      "slug": "tazza-the-song-of-beelzebub",
+      "origin_name": "Tazza: The Song of Beelzebub",
+      "type": "single",
+      "poster_url": "https://phimimg.com/uploads/movies/20261205/tazza-the-song-of-beelzebub-poster-2.webp",
+      "thumb_url": "https://phimimg.com/uploads/movies/20261205/tazza-the-song-of-beelzebub-thumb-2.webp",
+      "sub_docquyen": false,
+      "time": "130 phút",
+      "episode_current": "Hoàn Tất (1/1)",
+      "quality": "FHD",
+      "lang": "Vietsub",
+      "year": 2026,
+      "category": [
+        {
+          "id": "7a035ac0b37f5854f0f6979260899c90",
+          "name": "Hình Sự",
+          "slug": "hinh-su"
+        },
+        {
+          "id": "37a7b38b6184a5ebd3c43015aa20709d",
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        }
+      ],
+      "country": [
+        {
+          "id": "05de95be5fc404da9680bbb3dd8262e6",
+          "name": "Hàn Quốc",
+          "slug": "han-quoc"
+        }
+      ]
+    },
+    {
+      "tmdb": {
+        "id": "1185344",
+        "type": "movie",
+        "season": null,
+        "vote_average": 5.3,
+        "vote_count": 75
+      },
+      "imdb": {
+        "id": "tt29256561",
+        "vote_average": 0,
+        "vote_count": 0
+      },
+      "modified": {
+        "time": "2026-12-07T00:25:43.000Z"
+      },
+      "_id": "fde9f49b805e159a923d4d58eaa09376",
+      "name": "The Beast",
+      "slug": "the-beast",
+      "origin_name": "The Beast",
+      "type": "single",
+      "poster_url": "https://phimimg.com/uploads/movies/20261206/the-beast-poster.webp",
+      "thumb_url": "https://phimimg.com/uploads/movies/20261206/the-beast-thumb.webp",
+      "sub_docquyen": false,
+      "time": "99 phút",
+      "episode_current": "Hoàn Tất (1/1)",
+      "quality": "FHD",
+      "lang": "Vietsub",
+      "year": 2026,
+      "category": [
+        {
+          "id": "9822be111d2ccc29c7172c78b8af8ff5",
+          "name": "Hành Động",
+          "slug": "hanh-dong"
+        },
+        {
+          "id": "a7b065b92ad356387ef2e075dee66529",
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "country": [
+        {
+          "id": "932bbaca386ee0436ad0159117eabae4",
+          "name": "Anh",
+          "slug": "anh"
+        },
+        {
+          "id": "233f07690ce8b3c817f2ce39255da545",
+          "name": "Mỹ",
+          "slug": "my"
+        },
+        {
+          "id": "8a40abac202ab3659bb98f71f05458d1",
+          "name": "Tây Ban Nha",
+          "slug": "tay-ban-nha"
+        },
+        {
+          "id": "24a5bf049aeef94ab79bad1f73f16b92",
+          "name": "Đức",
+          "slug": "duc"
+        },
+        {
+          "id": "435a85571578e419ed511257881a1e75",
+          "name": "Úc",
+          "slug": "uc"
+        }
+      ]
+    },
+    {
+      "tmdb": {
+        "id": "106761",
+        "type": "tv",
+        "season": 2,
+        "vote_average": 7.9,
+        "vote_count": 35
+      },
+      "imdb": {
+        "id": "tt12867916",
+        "vote_average": 8,
+        "vote_count": 1685
+      },
+      "modified": {
+        "time": "2026-12-06T19:32:03.000Z"
+      },
+      "_id": "30110516dcaa52169cb99e9f54bd7e84",
+      "name": "Mặt Trái Của Mất Tích",
+      "slug": "mat-trai-cua-mat-tich",
+      "origin_name": "Missing: The Other Side",
+      "type": "series",
+      "poster_url": "https://phimimg.com/upload/vod/20241206-1/3ff071d59ef7e6e98f1692e17d099462.jpg",
+      "thumb_url": "https://phimimg.com/upload/vod/20241206-1/fa4cdfdd0491cb85ba5bab6f5af0b91c.jpg",
+      "sub_docquyen": false,
+      "time": "65 phút/tập",
+      "episode_current": "Hoàn Tất (26/26)",
+      "quality": "FHD",
+      "lang": "Vietsub",
+      "year": 2020,
+      "category": [
+        {
+          "name": "Bí Ẩn",
+          "slug": "bi-an",
+          "id": "2fb53017b3be83cd754a08adab3e916c"
+        },
+        {
+          "name": "Khoa Học",
+          "slug": "khoa-hoc",
+          "id": "0bcf4077916678de9b48c89221fcf8ae"
+        },
+        {
+          "name": "Viễn Tưởng",
+          "slug": "vien-tuong",
+          "id": "68564911f00849030f9c9c144ea1b931"
+        }
+      ],
+      "country": [
+        {
+          "name": "Hàn Quốc",
+          "slug": "han-quoc",
+          "id": "05de95be5fc404da9680bbb3dd8262e6"
+        }
+      ]
+    },
+    {
+      "tmdb": {
+        "id": "261315",
+        "type": "tv",
+        "season": 1,
+        "vote_average": 9,
+        "vote_count": 3
+      },
+      "imdb": {
+        "id": "tt37148648",
+        "vote_average": 0,
+        "vote_count": 0
+      },
+      "modified": {
+        "time": "2026-12-06T17:48:41.000Z"
+      },
+      "_id": "1e5ebf65816a94fe4ddc109372f0dd97",
+      "name": "Thập Vạn Cuồng Hoa Nhập Mộng Lai",
+      "slug": "thap-van-cuong-hoa-nhap-mong-lai",
+      "origin_name": "Blossom in Darkness",
+      "type": "series",
+      "poster_url": "https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-poster.webp",
+      "thumb_url": "https://phimimg.com/uploads/movies/20261117/thap-van-cuong-hoa-nhap-mong-lai-thumb.webp",
+      "sub_docquyen": false,
+      "time": "45 phút/tập",
+      "episode_current": "Hoàn Tất (30/30)",
+      "quality": "FHD",
+      "lang": "Vietsub + Thuyết Minh",
+      "year": 2026,
+      "category": [
+        {
+          "id": "37a7b38b6184a5ebd3c43015aa20709d",
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "id": "3a17c7283b71fa84e5a8d76fb790ed3e",
+          "name": "Cổ Trang",
+          "slug": "co-trang"
+        },
+        {
+          "id": "a7b065b92ad356387ef2e075dee66529",
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "country": [
+        {
+          "id": "3e075636c731fe0f889c69e0bf82c083",
+          "name": "Trung Quốc",
+          "slug": "trung-quoc"
+        }
+      ]
+    },
+    {
+      "tmdb": {
+        "id": "6637",
+        "type": "movie",
+        "season": null,
+        "vote_average": 6.4,
+        "vote_count": 5799
+      },
+      "imdb": {
+        "id": "tt0465234",
+        "vote_average": 6.5,
+        "vote_count": 269906
+      },
+      "modified": {
+        "time": "2026-12-06T15:15:23.000Z"
+      },
+      "_id": "1f086a86e2a604cfa7787dbbffe246cf",
+      "name": "Kho Báu Quốc Gia 2: Quyển Sách Bí Mật",
+      "slug": "kho-bau-quoc-gia-2-quyen-sach-bi-mat",
+      "origin_name": "National Treasure: Book of Secrets",
+      "type": "single",
+      "poster_url": "https://phimimg.com/uploads/movies/20261205/kho-bau-quoc-gia-2-quyen-sach-bi-mat-poster.webp",
+      "thumb_url": "https://phimimg.com/uploads/movies/20261205/kho-bau-quoc-gia-2-quyen-sach-bi-mat-thumb.webp",
+      "sub_docquyen": false,
+      "time": "124 phút",
+      "episode_current": "Hoàn Tất (1/1)",
+      "quality": "HD",
+      "lang": "Vietsub",
+      "year": 2007,
+      "category": [
+        {
+          "id": "9822be111d2ccc29c7172c78b8af8ff5",
+          "name": "Hành Động",
+          "slug": "hanh-dong"
+        },
+        {
+          "id": "66c78b23908113d478d8d85390a244b4",
+          "name": "Phiêu Lưu",
+          "slug": "phieu-luu"
+        },
+        {
+          "id": "2fb53017b3be83cd754a08adab3e916c",
+          "name": "Bí Ẩn",
+          "slug": "bi-an"
+        }
+      ],
+      "country": [
+        {
+          "id": "233f07690ce8b3c817f2ce39255da545",
+          "name": "Mỹ",
+          "slug": "my"
+        }
+      ]
+    },
+    {
+      "tmdb": {
+        "id": "332683",
+        "type": "tv",
+        "season": 1,
+        "vote_average": 8.5,
+        "vote_count": 2
+      },
+      "imdb": {
+        "id": "tt44914557",
+        "vote_average": 0,
+        "vote_count": 0
+      },
+      "modified": {
+        "time": "2026-12-06T14:54:36.000Z"
+      },
+      "_id": "b18b5389f8359b45dbb63774f3f60041",
+      "name": "Kéo Búa Mìn / Rock Paper Landmine / Glico",
+      "slug": "rock-paper-landmines",
+      "origin_name": "Rock, Paper, Landmines",
+      "type": "series",
+      "poster_url": "https://phimimg.com/uploads/movies/20261205/rock-paper-landmines-poster-2.webp",
+      "thumb_url": "https://phimimg.com/uploads/movies/20261205/rock-paper-landmines-thumb-2.webp",
+      "sub_docquyen": false,
+      "time": " phút/tập",
+      "episode_current": "Hoàn Tất (6/6)",
+      "quality": "FHD",
+      "lang": "Vietsub",
+      "year": 2026,
+      "category": [
+        {
+          "id": "37a7b38b6184a5ebd3c43015aa20709d",
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        }
+      ],
+      "country": [
+        {
+          "id": "d4097fbffa8f7149a61281437171eb83",
+          "name": "Nhật Bản",
+          "slug": "nhat-ban"
+        },
+        {
+          "id": "233f07690ce8b3c817f2ce39255da545",
+          "name": "Mỹ",
+          "slug": "my"
+        }
+      ]
+    },
+    {
+      "tmdb": {
+        "id": "291856",
+        "type": "tv",
+        "season": 1,
+        "vote_average": 0,
+        "vote_count": 0
+      },
+      "imdb": {
+        "id": "tt36984839",
+        "vote_average": 0,
+        "vote_count": 0
+      },
+      "modified": {
+        "time": "2026-12-06T14:17:07.000Z"
+      },
+      "_id": "585820b94b2481b66f0441b953923ab0",
+      "name": "Trọng Khí",
+      "slug": "trong-khi",
+      "origin_name": "Forging Justice",
+      "type": "series",
+      "poster_url": "https://phimimg.com/uploads/movies/20260810/trong-khi-poster.webp",
+      "thumb_url": "https://phimimg.com/uploads/movies/20260810/trong-khi-thumb.webp",
+      "sub_docquyen": false,
+      "time": "45 phút/tập",
+      "episode_current": "Hoàn Tất (38/38)",
+      "quality": "FHD",
+      "lang": "Vietsub",
+      "year": 2026,
+      "category": [
+        {
+          "id": "37a7b38b6184a5ebd3c43015aa20709d",
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "id": "a7b065b92ad356387ef2e075dee66529",
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "country": [
+        {
+          "id": "3e075636c731fe0f889c69e0bf82c083",
+          "name": "Trung Quốc",
+          "slug": "trung-quoc"
+        }
+      ]
+    },
+    {
+      "tmdb": {
+        "id": "1562642",
+        "type": "movie",
+        "season": null,
+        "vote_average": 8.6,
+        "vote_count": 48
+      },
+      "imdb": {
+        "id": "tt38686316",
+        "vote_average": 0,
+        "vote_count": 0
+      },
+      "modified": {
+        "time": "2026-12-06T14:05:29.000Z"
+      },
+      "_id": "25764e479f0dce0bb317601ff01e5b78",
+      "name": "Lính bóng ma",
+      "slug": "ghost-soldier",
+      "origin_name": "Ghost Soldier",
+      "type": "single",
+      "poster_url": "https://phimimg.com/uploads/movies/20261205/ghost-soldier-poster-2.webp",
+      "thumb_url": "https://phimimg.com/uploads/movies/20261205/ghost-soldier-thumb-2.webp",
+      "sub_docquyen": false,
+      "time": "90 phút",
+      "episode_current": "Hoàn Tất (1/1)",
+      "quality": "FHD",
+      "lang": "Vietsub",
+      "year": 2026,
+      "category": [
+        {
+          "id": "9822be111d2ccc29c7172c78b8af8ff5",
+          "name": "Hành Động",
+          "slug": "hanh-dong"
+        },
+        {
+          "id": "a7b065b92ad356387ef2e075dee66529",
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "country": [
+        {
+          "id": "233f07690ce8b3c817f2ce39255da545",
+          "name": "Mỹ",
+          "slug": "my"
+        },
+        {
+          "id": "dcd5551cbd22ea2372726daafcd679c1",
+          "name": "Hồng Kông",
+          "slug": "hong-kong"
+        }
+      ]
+    },
+    {
+      "tmdb": {
+        "id": "208929",
+        "type": "tv",
+        "season": 1,
+        "vote_average": 9.2,
+        "vote_count": 4
+      },
+      "imdb": {
+        "id": "tt40002142",
+        "vote_average": 0,
+        "vote_count": 0
+      },
+      "modified": {
+        "time": "2026-12-06T12:46:38.000Z"
+      },
+      "_id": "bc8b4a0bdcdbcf25ca2b22d4e91d19e6",
+      "name": "Hành Tinh Màu Xanh Dương III",
+      "slug": "blue-planet-iii",
+      "origin_name": "Blue Planet III",
+      "type": "series",
+      "poster_url": "https://phimimg.com/uploads/movies/20261205/blue-planet-iii-poster-2.webp",
+      "thumb_url": "https://phimimg.com/uploads/movies/20261205/blue-planet-iii-thumb-2.webp",
+      "sub_docquyen": false,
+      "time": "58 phút/tập",
+      "episode_current": "Hoàn Tất (6/6)",
+      "quality": "FHD",
+      "lang": "Vietsub",
+      "year": 2026,
+      "category": [
+        {
+          "id": "1645fa23fa33651cef84428b0dcc2130",
+          "name": "Tài Liệu",
+          "slug": "tai-lieu"
+        }
+      ],
+      "country": [
+        {
+          "id": "932bbaca386ee0436ad0159117eabae4",
+          "name": "Anh",
+          "slug": "anh"
+        },
+        {
+          "id": "24a5bf049aeef94ab79bad1f73f16b92",
+          "name": "Đức",
+          "slug": "duc"
+        },
+        {
+          "id": "92f688188aa938a03a61a786d6616dcb",
+          "name": "Pháp",
+          "slug": "phap"
+        }
+      ]
+    },
+    {
+      "tmdb": {
+        "id": "273207",
+        "type": "tv",
+        "season": 1,
+        "vote_average": 8,
+        "vote_count": 72
+      },
+      "imdb": {
+        "id": "tt33539520",
+        "vote_average": 0,
+        "vote_count": 0
+      },
+      "modified": {
+        "time": "2026-12-06T12:10:59.000Z"
+      },
+      "_id": "5432d41b56290c6f44baff62e33e0690",
+      "name": "Truy Tìm Công Lý / Thám Tử Neagley",
+      "slug": "truy-tim-cong-ly-tham-tu-neagley",
+      "origin_name": "Neagley",
+      "type": "series",
+      "poster_url": "https://phimimg.com/uploads/movies/20260920/truy-tim-cong-ly-poster.webp",
+      "thumb_url": "https://phimimg.com/uploads/movies/20260920/truy-tim-cong-ly-thumb.webp",
+      "sub_docquyen": false,
+      "time": "57 phút/tập",
+      "episode_current": "Hoàn Tất (13/13)",
+      "quality": "FHD",
+      "lang": "Vietsub",
+      "year": 2026,
+      "category": [
+        {
+          "id": "37a7b38b6184a5ebd3c43015aa20709d",
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "id": "2fb53017b3be83cd754a08adab3e916c",
+          "name": "Bí Ẩn",
+          "slug": "bi-an"
+        },
+        {
+          "id": "7a035ac0b37f5854f0f6979260899c90",
+          "name": "Hình Sự",
+          "slug": "hinh-su"
+        }
+      ],
+      "country": [
+        {
+          "id": "74d9fa92f4dea9ecea8fc2233dc7921a",
+          "name": "Âu Mỹ",
+          "slug": "au-my"
+        }
+      ]
+    },
+    {
+      "tmdb": {
+        "id": "127532",
+        "type": "tv",
+        "season": 1,
+        "vote_average": 8.7,
+        "vote_count": 1826
+      },
+      "imdb": {
+        "id": "tt21209876",
+        "vote_average": 8.5,
+        "vote_count": 112703
+      },
+      "modified": {
+        "time": "2026-12-06T07:28:32.000Z"
+      },
+      "_id": "035042d40726e6ace259bef71f0acb03",
+      "name": "Thăng cấp một mình",
+      "slug": "thang-cap-mot-minh",
+      "origin_name": "Solo Leveling",
+      "type": "hoathinh",
+      "poster_url": "https://phimimg.com/upload/vod/20251228-1/1ea9e68e59a1061cdadaa768314b7b49.jpg",
+      "thumb_url": "https://phimimg.com/upload/vod/20251228-1/09c9117969b2202d630d035456b6f6b0.jpg",
+      "sub_docquyen": false,
+      "time": "24 phút/tập",
+      "episode_current": "Hoàn Tất (26/26)",
+      "quality": "FHD",
+      "lang": "Vietsub",
+      "year": 2024,
+      "category": [
+        {
+          "name": "Hành Động",
+          "slug": "hanh-dong",
+          "id": "9822be111d2ccc29c7172c78b8af8ff5"
+        },
+        {
+          "name": "Phiêu Lưu",
+          "slug": "phieu-luu",
+          "id": "66c78b23908113d478d8d85390a244b4"
+        },
+        {
+          "name": "Khoa Học",
+          "slug": "khoa-hoc",
+          "id": "0bcf4077916678de9b48c89221fcf8ae"
+        },
+        {
+          "name": "Viễn Tưởng",
+          "slug": "vien-tuong",
+          "id": "68564911f00849030f9c9c144ea1b931"
+        }
+      ],
+      "country": [
+        {
+          "name": "Nhật Bản",
+          "slug": "nhat-ban",
+          "id": "d4097fbffa8f7149a61281437171eb83"
+        }
+      ]
+    },
+    {
+      "tmdb": {
+        "id": "1600162",
+        "type": "movie",
+        "season": null,
+        "vote_average": 0,
+        "vote_count": 0
+      },
+      "imdb": {
+        "id": null,
+        "vote_average": 0,
+        "vote_count": 0
+      },
+      "modified": {
+        "time": "2026-12-06T06:37:20.000Z"
+      },
+      "_id": "e2fd3d57e43d80a5df90a90a0da3bbf8",
+      "name": "Cảm Ơn Người Đã Thức Cùng Tôi",
+      "slug": "cam-on-nguoi-da-thuc-cung-toi",
+      "origin_name": "A Little Dream Of Me",
+      "type": "single",
+      "poster_url": "https://phimimg.com/upload/vod/20260505-1/84dd9f7b90730c33851c51114ebfc52e.jpg",
+      "thumb_url": "https://phimimg.com/upload/vod/20260505-1/1768d1faf91a6bfbafe0edac3df738a5.jpg",
+      "sub_docquyen": false,
+      "time": "137 phút",
+      "episode_current": "Full",
+      "quality": "FHD",
+      "lang": "Thuyết Minh",
+      "year": 2026,
+      "category": [
+        {
+          "id": "a2492d6cbc4d58f115406ca14e5ec7b6",
+          "name": "Gia Đình",
+          "slug": "gia-dinh"
+        }
+      ],
+      "country": [
+        {
+          "id": "f6ce1ae8b39af9d38d653b8a0890adb8",
+          "name": "Việt Nam",
+          "slug": "viet-nam"
+        }
+      ]
+    },
+    {
+      "tmdb": {
+        "id": "314647",
+        "type": "tv",
+        "season": 1,
+        "vote_average": 8.2,
+        "vote_count": 6
+      },
+      "imdb": {
+        "id": "tt42498501",
+        "vote_average": 0,
+        "vote_count": 0
+      },
+      "modified": {
+        "time": "2026-12-06T05:14:01.000Z"
+      },
+      "_id": "f6a3178b13997ac8ac7e7fa3034d68bf",
+      "name": "GIFT",
+      "slug": "gift",
+      "origin_name": "GIFT",
+      "type": "series",
+      "poster_url": "https://phimimg.com/uploads/movies/20261205/gift-poster-2.webp",
+      "thumb_url": "https://phimimg.com/uploads/movies/20261205/gift-thumb-2.webp",
+      "sub_docquyen": false,
+      "time": " phút/tập",
+      "episode_current": "Hoàn Tất (3/3)",
+      "quality": "FHD",
+      "lang": "Vietsub",
+      "year": 2026,
+      "category": [
+        {
+          "id": "37a7b38b6184a5ebd3c43015aa20709d",
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        }
+      ],
+      "country": [
+        {
+          "id": "d4097fbffa8f7149a61281437171eb83",
+          "name": "Nhật Bản",
+          "slug": "nhat-ban"
+        }
+      ]
+    },
+    {
+      "tmdb": {
+        "id": "288672",
+        "type": "tv",
+        "season": 1,
+        "vote_average": 6.1,
+        "vote_count": 12
+      },
+      "imdb": {
+        "id": "tt36475261",
+        "vote_average": 0,
+        "vote_count": 0
+      },
+      "modified": {
+        "time": "2026-12-06T02:42:18.000Z"
+      },
+      "_id": "7408e04c13ac80d656d50a4dc84aa89e",
+      "name": "Kiêu hãnh và định kiến",
+      "slug": "pride-and-prejudice",
+      "origin_name": "Pride and Prejudice",
+      "type": "series",
+      "poster_url": "https://phimimg.com/uploads/movies/20261205/pride-and-prejudice-poster-2.webp",
+      "thumb_url": "https://phimimg.com/uploads/movies/20261205/pride-and-prejudice-thumb-2.webp",
+      "sub_docquyen": false,
+      "time": " phút/tập",
+      "episode_current": "Hoàn Tất (6/6)",
+      "quality": "FHD",
+      "lang": "Vietsub",
+      "year": 2026,
+      "category": [
+        {
+          "id": "37a7b38b6184a5ebd3c43015aa20709d",
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        }
+      ],
+      "country": [
+        {
+          "id": "932bbaca386ee0436ad0159117eabae4",
+          "name": "Anh",
+          "slug": "anh"
+        }
+      ]
+    },
+    {
+      "tmdb": {
+        "id": "1591961",
+        "type": "movie",
+        "season": null,
+        "vote_average": 4.5,
+        "vote_count": 3
+      },
+      "imdb": {
+        "id": "tt39107065",
+        "vote_average": 0,
+        "vote_count": 0
+      },
+      "modified": {
+        "time": "2026-12-05T21:37:44.000Z"
+      },
+      "_id": "de4f2c5ad3645e840fe874346feb829f",
+      "name": "Bạn Gái Cuồng Nữ Quyền Của Tôi",
+      "slug": "my-crazy-feminist-girlfriend",
+      "origin_name": "My Crazy Feminist Girlfriend",
+      "type": "single",
+      "poster_url": "https://phimimg.com/uploads/movies/20261205/my-crazy-feminist-girlfriend-poster-2.webp",
+      "thumb_url": "https://phimimg.com/uploads/movies/20261205/my-crazy-feminist-girlfriend-thumb-2.webp",
+      "sub_docquyen": false,
+      "time": "99 phút",
+      "episode_current": "Hoàn Tất (1/1)",
+      "quality": "FHD",
+      "lang": "Vietsub",
+      "year": 2026,
+      "category": [
+        {
+          "id": "bb2b4b030608ca5984c8dd0770f5b40b",
+          "name": "Tình Cảm",
+          "slug": "tinh-cam"
+        },
+        {
+          "id": "ba6fd52e5a3aca80eaaf1a3b50a182db",
+          "name": "Hài Hước",
+          "slug": "hai-huoc"
+        }
+      ],
+      "country": [
+        {
+          "id": "d4097fbffa8f7149a61281437171eb83",
+          "name": "Nhật Bản",
+          "slug": "nhat-ban"
+        }
+      ]
+    },
+    {
+      "tmdb": {
+        "id": "279246",
+        "type": "tv",
+        "season": 1,
+        "vote_average": 8.3,
+        "vote_count": 11
+      },
+      "imdb": {
+        "id": "tt39325975",
+        "vote_average": 0,
+        "vote_count": 0
+      },
+      "modified": {
+        "time": "2026-12-05T20:50:36.000Z"
+      },
+      "_id": "f84954c14fc85c132ab898452bb869a6",
+      "name": "Hoàng Hậu Tái Hôn",
+      "slug": "hoang-hau-tai-hon",
+      "origin_name": "The Remarried Empress",
+      "type": "series",
+      "poster_url": "https://phimimg.com/uploads/movies/20261105/hoang-hau-tai-hon-poster.webp",
+      "thumb_url": "https://phimimg.com/uploads/movies/20261105/hoang-hau-tai-hon-thumb.webp",
+      "sub_docquyen": false,
+      "time": "50 phút/tập",
+      "episode_current": "Tập 08",
+      "quality": "FHD",
+      "lang": "Vietsub",
+      "year": 2026,
+      "category": [
+        {
+          "id": "37a7b38b6184a5ebd3c43015aa20709d",
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "id": "0bcf4077916678de9b48c89221fcf8ae",
+          "name": "Khoa Học",
+          "slug": "khoa-hoc"
+        },
+        {
+          "id": "68564911f00849030f9c9c144ea1b931",
+          "name": "Viễn Tưởng",
+          "slug": "vien-tuong"
+        },
+        {
+          "id": "3a17c7283b71fa84e5a8d76fb790ed3e",
+          "name": "Cổ Trang",
+          "slug": "co-trang"
+        },
+        {
+          "id": "2fb53017b3be83cd754a08adab3e916c",
+          "name": "Bí Ẩn",
+          "slug": "bi-an"
+        }
+      ],
+      "country": [
+        {
+          "id": "05de95be5fc404da9680bbb3dd8262e6",
+          "name": "Hàn Quốc",
+          "slug": "han-quoc"
+        }
+      ]
+    },
+    {
+      "tmdb": {
+        "id": "1195803",
+        "type": "movie",
+        "season": null,
+        "vote_average": 7.6,
+        "vote_count": 118
+      },
+      "imdb": {
+        "id": "tt29611136",
+        "vote_average": 7.4,
+        "vote_count": 4315
+      },
+      "modified": {
+        "time": "2026-12-05T16:29:38.000Z"
+      },
+      "_id": "1409e31c6777eceab4d2fa71d97def5b",
+      "name": "Chồng Mây Tre",
+      "slug": "wicker",
+      "origin_name": "Wicker",
+      "type": "single",
+      "poster_url": "https://phimimg.com/uploads/movies/20261205/wicker-poster-2.webp",
+      "thumb_url": "https://phimimg.com/uploads/movies/20261205/wicker-thumb-2.webp",
+      "sub_docquyen": false,
+      "time": "105 phút",
+      "episode_current": "Hoàn Tất (1/1)",
+      "quality": "FHD",
+      "lang": "Vietsub",
+      "year": 2026,
+      "category": [
+        {
+          "id": "bb2b4b030608ca5984c8dd0770f5b40b",
+          "name": "Tình Cảm",
+          "slug": "tinh-cam"
+        },
+        {
+          "id": "68564911f00849030f9c9c144ea1b931",
+          "name": "Viễn Tưởng",
+          "slug": "vien-tuong"
+        },
+        {
+          "id": "ba6fd52e5a3aca80eaaf1a3b50a182db",
+          "name": "Hài Hước",
+          "slug": "hai-huoc"
+        }
+      ],
+      "country": [
+        {
+          "id": "932bbaca386ee0436ad0159117eabae4",
+          "name": "Anh",
+          "slug": "anh"
+        },
+        {
+          "id": "233f07690ce8b3c817f2ce39255da545",
+          "name": "Mỹ",
+          "slug": "my"
+        }
+      ]
+    },
+    {
+      "tmdb": {
+        "id": "262388",
+        "type": "tv",
+        "season": 1,
+        "vote_average": 8.4,
+        "vote_count": 86
+      },
+      "imdb": {
+        "id": "tt33253070",
+        "vote_average": 6.3,
+        "vote_count": 884
+      },
+      "modified": {
+        "time": "2026-12-05T16:14:59.000Z"
+      },
+      "_id": "6a5091771ccf8897c402bc58",
+      "name": "Bóng Ma Báo Thù",
+      "slug": "bong-ma-bao-thu",
+      "origin_name": "M.I.A.",
+      "type": "series",
+      "poster_url": "https://phimimg.com/uploads/movies/20260710/bong-ma-bao-thu-poster.webp",
+      "thumb_url": "https://phimimg.com/uploads/movies/20260710/bong-ma-bao-thu-thumb.webp",
+      "sub_docquyen": false,
+      "time": "50 phút/tập",
+      "episode_current": "Hoàn Tất (9/9)",
+      "quality": "FHD",
+      "lang": "Vietsub",
+      "year": 2026,
+      "category": [
+        {
+          "name": "Chính Kịch",
+          "slug": "chinh-kich",
+          "id": "37a7b38b6184a5ebd3c43015aa20709d"
+        },
+        {
+          "name": "Hành Động",
+          "slug": "hanh-dong",
+          "id": "9822be111d2ccc29c7172c78b8af8ff5"
+        },
+        {
+          "name": "Hình Sự",
+          "slug": "hinh-su",
+          "id": "7a035ac0b37f5854f0f6979260899c90"
+        }
+      ],
+      "country": [
+        {
+          "name": "Âu Mỹ",
+          "slug": "au-my",
+          "id": "74d9fa92f4dea9ecea8fc2233dc7921a"
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "totalItems": 30698,
+    "totalItemsPerPage": 24,
+    "currentPage": 1,
+    "totalPages": 1280,
+    "updateToday": 3
+  }
+}

@@ -1,0 +1,751 @@
+{
+  "provider": "Icons8",
+  "license": "https://icons8.com/license",
+  "licenseUsage": "PNG 96 px with attribution",
+  "attribution": "Cài đặt → Thông tin ứng dụng",
+  "packs": {
+    "outline": "fluent-systems-regular",
+    "filled": "fluent-systems-filled"
+  },
+  "sizeDp": {
+    "extraSmall": 16,
+    "small": 20,
+    "default": 24,
+    "large": 28,
+    "extraLarge": 32,
+    "emptyState": 56,
+    "minTouch": 48
+  },
+  "icons": {
+    "arrow": {
+      "usage": "Mở nội dung",
+      "outline": {
+        "id": "b8rKT75QG14x",
+        "name": "Right",
+        "commonName": "right",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/b8rKT75QG14x/right",
+        "assetUrl": "https://img.icons8.com/?id=b8rKT75QG14x&format=png&size=96",
+        "sha256": "e302ec26ea36dade8011592b71907c0d4aa85208278135ce1eeaa810039556d7",
+        "resource": "ic_arrow",
+        "file": "app/src/main/res/drawable-nodpi/ic_arrow.png"
+      }
+    },
+    "back": {
+      "usage": "Quay lại",
+      "outline": {
+        "id": "20i9yZTsnnmg",
+        "name": "Left",
+        "commonName": "left",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/20i9yZTsnnmg/left",
+        "assetUrl": "https://img.icons8.com/?id=20i9yZTsnnmg&format=png&size=96",
+        "sha256": "b5b031d984b106ef9e0d40b92a353cb7b397eedf390b5df8a6dd4437984d639c",
+        "resource": "ic_back",
+        "file": "app/src/main/res/drawable-nodpi/ic_back.png"
+      }
+    },
+    "backup": {
+      "usage": "Sao lưu",
+      "outline": {
+        "id": "jWe1OSk9gqJS",
+        "name": "Data Backup",
+        "commonName": "data-backup",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/jWe1OSk9gqJS/data-backup",
+        "assetUrl": "https://img.icons8.com/?id=jWe1OSk9gqJS&format=png&size=96",
+        "sha256": "fa7b8294cebca3bf81fe094c1019b3f82292f26109e4fdf7ba774557c441505c",
+        "resource": "ic_backup",
+        "file": "app/src/main/res/drawable-nodpi/ic_backup.png"
+      }
+    },
+    "bell": {
+      "usage": "Thông báo",
+      "outline": {
+        "id": "eMfeVHKyTnkc",
+        "name": "Notification",
+        "commonName": "appointment-reminders",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/eMfeVHKyTnkc/appointment-reminders",
+        "assetUrl": "https://img.icons8.com/?id=eMfeVHKyTnkc&format=png&size=96",
+        "sha256": "37ed654dbbd9a1c6c5a3ac7c513c773dac8e50ca9800ec5a4b65e0dbcd239c6b",
+        "resource": "ic_bell",
+        "file": "app/src/main/res/drawable-nodpi/ic_bell.png"
+      }
+    },
+    "brightness": {
+      "usage": "Độ sáng",
+      "outline": {
+        "id": "JHsm5oZeWqae",
+        "name": "Sun",
+        "commonName": "sun",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/JHsm5oZeWqae/sun",
+        "assetUrl": "https://img.icons8.com/?id=JHsm5oZeWqae&format=png&size=96",
+        "sha256": "9a1cffa8463f9815a4111f688b180de013c0114405763e7341c3c929fc039318",
+        "resource": "ic_brightness",
+        "file": "app/src/main/res/drawable-nodpi/ic_brightness.png"
+      }
+    },
+    "check": {
+      "usage": "Đã xem",
+      "outline": {
+        "id": "VfY8rwjNJSAQ",
+        "name": "Done",
+        "commonName": "checkmark",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/VfY8rwjNJSAQ/checkmark",
+        "assetUrl": "https://img.icons8.com/?id=VfY8rwjNJSAQ&format=png&size=96",
+        "sha256": "aaab093fb49ac325d13d608cd0ef3741ba9e7e9d5c0d23899ff04403cbc10d0c",
+        "resource": "ic_check",
+        "file": "app/src/main/res/drawable-nodpi/ic_check.png"
+      }
+    },
+    "clock": {
+      "usage": "Lịch sử",
+      "outline": {
+        "id": "mDMf4QY53cql",
+        "name": "Time Machine",
+        "commonName": "time-machine",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/mDMf4QY53cql/time-machine",
+        "assetUrl": "https://img.icons8.com/?id=mDMf4QY53cql&format=png&size=96",
+        "sha256": "9655cfad7ae3f8423e39b554b1bf80b81e9e8cb9293eb08a1cd8857745613a9f",
+        "resource": "ic_clock",
+        "file": "app/src/main/res/drawable-nodpi/ic_clock.png"
+      },
+      "filled": {
+        "id": "aaTpj20wTQGS",
+        "name": "Time Machine",
+        "commonName": "time-machine",
+        "platform": "fluent-systems-filled",
+        "sourceUrl": "https://icons8.com/icon/aaTpj20wTQGS/time-machine",
+        "assetUrl": "https://img.icons8.com/?id=aaTpj20wTQGS&format=png&size=96",
+        "sha256": "bb430199e1fd8c28925e8c94b468c6f2de31b9a830baf0daf5f36541531cf5b2",
+        "resource": "ic_clock_filled",
+        "file": "app/src/main/res/drawable-nodpi/ic_clock_filled.png"
+      }
+    },
+    "close": {
+      "usage": "Đóng",
+      "outline": {
+        "id": "IyF52aJ6ROno",
+        "name": "Multiply",
+        "commonName": "multiply",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/IyF52aJ6ROno/multiply",
+        "assetUrl": "https://img.icons8.com/?id=IyF52aJ6ROno&format=png&size=96",
+        "sha256": "09080bf76c435f33e367ca4e89226e23336f5f2d2fd81501412f455cce5eeed1",
+        "resource": "ic_close",
+        "file": "app/src/main/res/drawable-nodpi/ic_close.png"
+      }
+    },
+    "compass": {
+      "usage": "Khám phá",
+      "outline": {
+        "id": "aBDIThwGtLKb",
+        "name": "Compass",
+        "commonName": "compass",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/aBDIThwGtLKb/compass",
+        "assetUrl": "https://img.icons8.com/?id=aBDIThwGtLKb&format=png&size=96",
+        "sha256": "c8ab82fef7434f995fa789e82630edc0c74b884b3af5b13f152290ca22a6d4b7",
+        "resource": "ic_compass",
+        "file": "app/src/main/res/drawable-nodpi/ic_compass.png"
+      }
+    },
+    "down": {
+      "usage": "Mở danh sách",
+      "outline": {
+        "id": "QEjCtdXzfP6B",
+        "name": "Drop Down Arrow",
+        "commonName": "expand-arrow",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/QEjCtdXzfP6B/expand-arrow",
+        "assetUrl": "https://img.icons8.com/?id=QEjCtdXzfP6B&format=png&size=96",
+        "sha256": "0f5b76b6d850a699d9eb3b824cc914343b99e683cf6894a18518d94a123933fd",
+        "resource": "ic_down",
+        "file": "app/src/main/res/drawable-nodpi/ic_down.png"
+      }
+    },
+    "expand": {
+      "usage": "Toàn màn hình",
+      "outline": {
+        "id": "ILoJv0kDQMWo",
+        "name": "Full Screen",
+        "commonName": "full-screen",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/ILoJv0kDQMWo/full-screen",
+        "assetUrl": "https://img.icons8.com/?id=ILoJv0kDQMWo&format=png&size=96",
+        "sha256": "17a88fa6410543b8644a55f6bb4231ddcf84fa0e90cbec734dcfcb86cc7e2478",
+        "resource": "ic_expand",
+        "file": "app/src/main/res/drawable-nodpi/ic_expand.png"
+      }
+    },
+    "film": {
+      "usage": "Cuộn phim",
+      "outline": {
+        "id": "l0d84RsQtZYw",
+        "name": "Film Reel",
+        "commonName": "film-reel",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/l0d84RsQtZYw/film-reel",
+        "assetUrl": "https://img.icons8.com/?id=l0d84RsQtZYw&format=png&size=96",
+        "sha256": "d9944d449c6736797f42217d3e570c03d1c9eb9a12ce60fcdbafffba335715e6",
+        "resource": "ic_film",
+        "file": "app/src/main/res/drawable-nodpi/ic_film.png"
+      }
+    },
+    "filter": {
+      "usage": "Bộ lọc",
+      "outline": {
+        "id": "t0sXJJOlHoXc",
+        "name": "Tune",
+        "commonName": "horizontal-settings-mixer",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/t0sXJJOlHoXc/horizontal-settings-mixer",
+        "assetUrl": "https://img.icons8.com/?id=t0sXJJOlHoXc&format=png&size=96",
+        "sha256": "5cbfa50240d93394a9c25a12fd1ffafa2d25befba3a7e765f2e6f8d4c1778fd8",
+        "resource": "ic_filter",
+        "file": "app/src/main/res/drawable-nodpi/ic_filter.png"
+      }
+    },
+    "follow": {
+      "usage": "Lưu phim",
+      "outline": {
+        "id": "qePzjQLJYgjF",
+        "name": "Bookmark",
+        "commonName": "bookmark-ribbon",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/qePzjQLJYgjF/bookmark-ribbon",
+        "assetUrl": "https://img.icons8.com/?id=qePzjQLJYgjF&format=png&size=96",
+        "sha256": "c172828c6544a91daa34c09b5a412854832f3c7ba47271bbd672bd71052455cd",
+        "resource": "ic_follow",
+        "file": "app/src/main/res/drawable-nodpi/ic_follow.png"
+      },
+      "filled": {
+        "id": "mah7DGc4GwAU",
+        "name": "Bookmark",
+        "commonName": "bookmark-ribbon",
+        "platform": "fluent-systems-filled",
+        "sourceUrl": "https://icons8.com/icon/mah7DGc4GwAU/bookmark-ribbon",
+        "assetUrl": "https://img.icons8.com/?id=mah7DGc4GwAU&format=png&size=96",
+        "sha256": "213a499003bf4ac445d3c532a95fad3cfcae79ab893152768207e1d0146fd3ce",
+        "resource": "ic_follow_filled",
+        "file": "app/src/main/res/drawable-nodpi/ic_follow_filled.png"
+      }
+    },
+    "forward": {
+      "usage": "Tua nhanh",
+      "outline": {
+        "id": "xg2Bb3HhRuc6",
+        "name": "Fast Forward",
+        "commonName": "fast-forward",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/xg2Bb3HhRuc6/fast-forward",
+        "assetUrl": "https://img.icons8.com/?id=xg2Bb3HhRuc6&format=png&size=96",
+        "sha256": "4c81fb432debd9964ced296e49138b3e6181a258d86e568f6f397bdff6019069",
+        "resource": "ic_forward",
+        "file": "app/src/main/res/drawable-nodpi/ic_forward.png"
+      }
+    },
+    "heart": {
+      "usage": "Yêu thích",
+      "outline": {
+        "id": "DxIsF9smUsRE",
+        "name": "Heart",
+        "commonName": "like",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/DxIsF9smUsRE/like",
+        "assetUrl": "https://img.icons8.com/?id=DxIsF9smUsRE&format=png&size=96",
+        "sha256": "692a5c0634b9a162336c2ea3924703acd62b273292a1cb0a8a2b6d0cf48736cc",
+        "resource": "ic_heart",
+        "file": "app/src/main/res/drawable-nodpi/ic_heart.png"
+      },
+      "filled": {
+        "id": "ZMKbs42Bcppu",
+        "name": "Heart",
+        "commonName": "like",
+        "platform": "fluent-systems-filled",
+        "sourceUrl": "https://icons8.com/icon/ZMKbs42Bcppu/like",
+        "assetUrl": "https://img.icons8.com/?id=ZMKbs42Bcppu&format=png&size=96",
+        "sha256": "6f94911c246c541c27b01ee8ba482e119855910a5682f19445ea24734ab5f7a7",
+        "resource": "ic_heart_filled",
+        "file": "app/src/main/res/drawable-nodpi/ic_heart_filled.png"
+      }
+    },
+    "home": {
+      "usage": "Trang chủ",
+      "outline": {
+        "id": "i6fZC6wuprSu",
+        "name": "Home",
+        "commonName": "home",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/i6fZC6wuprSu/home",
+        "assetUrl": "https://img.icons8.com/?id=i6fZC6wuprSu&format=png&size=96",
+        "sha256": "74a33fb223208f1033081acf14726b88a6557325bcbead779307c145028fa494",
+        "resource": "ic_home",
+        "file": "app/src/main/res/drawable-nodpi/ic_home.png"
+      },
+      "filled": {
+        "id": "1iF9PyJ2Thzo",
+        "name": "Home",
+        "commonName": "home",
+        "platform": "fluent-systems-filled",
+        "sourceUrl": "https://icons8.com/icon/1iF9PyJ2Thzo/home",
+        "assetUrl": "https://img.icons8.com/?id=1iF9PyJ2Thzo&format=png&size=96",
+        "sha256": "b3314b740a3ef222f6c4804c0007f38b336a6d7fd88f28dfd1d3d1174ca1a2f8",
+        "resource": "ic_home_filled",
+        "file": "app/src/main/res/drawable-nodpi/ic_home_filled.png"
+      }
+    },
+    "info": {
+      "usage": "Thông tin",
+      "outline": {
+        "id": "lzICmAiUWSkI",
+        "name": "Info",
+        "commonName": "info",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/lzICmAiUWSkI/info",
+        "assetUrl": "https://img.icons8.com/?id=lzICmAiUWSkI&format=png&size=96",
+        "sha256": "96922fed4fde18645a830561453bf9900302172a3c43eb6410036b04853138c6",
+        "resource": "ic_info",
+        "file": "app/src/main/res/drawable-nodpi/ic_info.png"
+      }
+    },
+    "language": {
+      "usage": "Ngôn ngữ",
+      "outline": {
+        "id": "ATyopqqrSNu8",
+        "name": "Translation",
+        "commonName": "translation",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/ATyopqqrSNu8/translation",
+        "assetUrl": "https://img.icons8.com/?id=ATyopqqrSNu8&format=png&size=96",
+        "sha256": "8aceb78f42f32f788cb349b1eaee427aead9a6dd072e540dc1839958840fb0a0",
+        "resource": "ic_language",
+        "file": "app/src/main/res/drawable-nodpi/ic_language.png"
+      }
+    },
+    "library": {
+      "usage": "Thư viện",
+      "outline": {
+        "id": "Q6YAD8yndNb4",
+        "name": "Book Shelf",
+        "commonName": "book-shelf",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/Q6YAD8yndNb4/book-shelf",
+        "assetUrl": "https://img.icons8.com/?id=Q6YAD8yndNb4&format=png&size=96",
+        "sha256": "0b3e4efb622f97689ca851bca953572bb7a925422db1ee5bf7bc0f0bec35cbd6",
+        "resource": "ic_library",
+        "file": "app/src/main/res/drawable-nodpi/ic_library.png"
+      },
+      "filled": {
+        "id": "HS2lIGwuu58h",
+        "name": "Book Shelf",
+        "commonName": "book-shelf",
+        "platform": "fluent-systems-filled",
+        "sourceUrl": "https://icons8.com/icon/HS2lIGwuu58h/book-shelf",
+        "assetUrl": "https://img.icons8.com/?id=HS2lIGwuu58h&format=png&size=96",
+        "sha256": "37ba33861ec6e90499afddc1f054f0736ef57d3ea9b1e2ac6c52a20ed17c3ce9",
+        "resource": "ic_library_filled",
+        "file": "app/src/main/res/drawable-nodpi/ic_library_filled.png"
+      }
+    },
+    "lock": {
+      "usage": "Khóa",
+      "outline": {
+        "id": "XkaSssewbJSt",
+        "name": "Lock",
+        "commonName": "lock",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/XkaSssewbJSt/lock",
+        "assetUrl": "https://img.icons8.com/?id=XkaSssewbJSt&format=png&size=96",
+        "sha256": "11d7c7fb0ada42331fd9c1ab5a5853d6eb71806a7a4b6e2afaf9b2df059d37c0",
+        "resource": "ic_lock",
+        "file": "app/src/main/res/drawable-nodpi/ic_lock.png"
+      }
+    },
+    "minimize": {
+      "usage": "Thu nhỏ",
+      "outline": {
+        "id": "2Td09ZjK3z6T",
+        "name": "Collapse",
+        "commonName": "collapse",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/2Td09ZjK3z6T/collapse",
+        "assetUrl": "https://img.icons8.com/?id=2Td09ZjK3z6T&format=png&size=96",
+        "sha256": "4df05638113290b9b0f71375ded5ab57735ea2913e17521c4278008ad8fa18c7",
+        "resource": "ic_minimize",
+        "file": "app/src/main/res/drawable-nodpi/ic_minimize.png"
+      }
+    },
+    "minus": {
+      "usage": "Giảm",
+      "outline": {
+        "id": "2tT9vkUSoRrL",
+        "name": "Subtract",
+        "commonName": "minus-math",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/2tT9vkUSoRrL/minus-math",
+        "assetUrl": "https://img.icons8.com/?id=2tT9vkUSoRrL&format=png&size=96",
+        "sha256": "433664a8ea4d2445d93e80c01867f7f998375328aa6bd138482250924f04e539",
+        "resource": "ic_minus",
+        "file": "app/src/main/res/drawable-nodpi/ic_minus.png"
+      }
+    },
+    "palette": {
+      "usage": "Giao diện",
+      "outline": {
+        "id": "tm4O6Iwam3az",
+        "name": "Paint Palette",
+        "commonName": "paint-palette",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/tm4O6Iwam3az/paint-palette",
+        "assetUrl": "https://img.icons8.com/?id=tm4O6Iwam3az&format=png&size=96",
+        "sha256": "c01628e04b2f0e9863a4086e117d8cba114637ee475e57fd19a9f41007674573",
+        "resource": "ic_palette",
+        "file": "app/src/main/res/drawable-nodpi/ic_palette.png"
+      }
+    },
+    "pause": {
+      "usage": "Tạm dừng",
+      "outline": {
+        "id": "loCnEON0huJG",
+        "name": "Pause Button",
+        "commonName": "circled-pause",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/loCnEON0huJG/circled-pause",
+        "assetUrl": "https://img.icons8.com/?id=loCnEON0huJG&format=png&size=96",
+        "sha256": "6eef251a08a20d5c336416e59fdd0963d5aaa2e9a46a3a70cb0f0465dbf90d08",
+        "resource": "ic_pause",
+        "file": "app/src/main/res/drawable-nodpi/ic_pause.png"
+      }
+    },
+    "pip": {
+      "usage": "Cửa sổ nổi",
+      "outline": {
+        "id": "zMH2xdqBHp3V",
+        "name": "Picture in Picture",
+        "commonName": "picture-in-picture",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/zMH2xdqBHp3V/picture-in-picture",
+        "assetUrl": "https://img.icons8.com/?id=zMH2xdqBHp3V&format=png&size=96",
+        "sha256": "adf64d06a08b8d0342741d78c9fa7c089ccb253ea1e9f1926447a918affa9af9",
+        "resource": "ic_pip",
+        "file": "app/src/main/res/drawable-nodpi/ic_pip.png"
+      }
+    },
+    "play": {
+      "usage": "Phát",
+      "outline": {
+        "id": "bqOL9fT7XSdo",
+        "name": "Circled Play Button",
+        "commonName": "circled-play",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/bqOL9fT7XSdo/circled-play",
+        "assetUrl": "https://img.icons8.com/?id=bqOL9fT7XSdo&format=png&size=96",
+        "sha256": "61fe16589b7c5ac96469a1e17a148cb0f2ad0d5911e20c3f0a289de9422bde86",
+        "resource": "ic_play",
+        "file": "app/src/main/res/drawable-nodpi/ic_play.png"
+      },
+      "filled": {
+        "id": "rO5ATRDGnabW",
+        "name": "Circled Play Button",
+        "commonName": "circled-play",
+        "platform": "fluent-systems-filled",
+        "sourceUrl": "https://icons8.com/icon/rO5ATRDGnabW/circled-play",
+        "assetUrl": "https://img.icons8.com/?id=rO5ATRDGnabW&format=png&size=96",
+        "sha256": "96c5f59da7143b6966df71b835517636f4410d14782afbc9f3b6b39ecfd29acd",
+        "resource": "ic_play_filled",
+        "file": "app/src/main/res/drawable-nodpi/ic_play_filled.png"
+      }
+    },
+    "rewind": {
+      "usage": "Tua lùi nhanh",
+      "outline": {
+        "id": "JrN2TdwYr9Vk",
+        "name": "Rewind",
+        "commonName": "rewind",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/JrN2TdwYr9Vk/rewind",
+        "assetUrl": "https://img.icons8.com/?id=JrN2TdwYr9Vk&format=png&size=96",
+        "sha256": "9ca2c77a067de7fab861c958af82a4c5d8c9ec43ede5344f2a918546fc8cb7d8",
+        "resource": "ic_rewind",
+        "file": "app/src/main/res/drawable-nodpi/ic_rewind.png"
+      }
+    },
+    "search": {
+      "usage": "Tìm kiếm",
+      "outline": {
+        "id": "XU3XKgdpT0qG",
+        "name": "Search",
+        "commonName": "search",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/XU3XKgdpT0qG/search",
+        "assetUrl": "https://img.icons8.com/?id=XU3XKgdpT0qG&format=png&size=96",
+        "sha256": "d3873b9da462673e2ba5474447ce8b423c1526043fd90755f66aa8b124676399",
+        "resource": "ic_search",
+        "file": "app/src/main/res/drawable-nodpi/ic_search.png"
+      },
+      "filled": {
+        "id": "elSdeHsB03U3",
+        "name": "Search",
+        "commonName": "search",
+        "platform": "fluent-systems-filled",
+        "sourceUrl": "https://icons8.com/icon/elSdeHsB03U3/search",
+        "assetUrl": "https://img.icons8.com/?id=elSdeHsB03U3&format=png&size=96",
+        "sha256": "9dc171bca38114012cd00c99dfed4fa791e7f7f08245b2b4cb0f23ddb179d2f6",
+        "resource": "ic_search_filled",
+        "file": "app/src/main/res/drawable-nodpi/ic_search_filled.png"
+      }
+    },
+    "seek_back": {
+      "usage": "Tua lùi",
+      "outline": {
+        "id": "cGj6PawESIZn",
+        "name": "Replay",
+        "commonName": "replay",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/cGj6PawESIZn/replay",
+        "assetUrl": "https://img.icons8.com/?id=cGj6PawESIZn&format=png&size=96",
+        "sha256": "fb56661cee358b88fb50caac5144b682c5e3ff8ae8ab353c5541b459fadbff53",
+        "resource": "ic_seek_back",
+        "file": "app/src/main/res/drawable-nodpi/ic_seek_back.png"
+      }
+    },
+    "seek_forward": {
+      "usage": "Tua tiến",
+      "outline": {
+        "id": "0BQGp1zaYp5N",
+        "name": "Restart",
+        "commonName": "restart",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/0BQGp1zaYp5N/restart",
+        "assetUrl": "https://img.icons8.com/?id=0BQGp1zaYp5N&format=png&size=96",
+        "sha256": "45797e05dcd86f0e05c8da579da2a0576055f9aad1049f969b45af2e54619c88",
+        "resource": "ic_seek_forward",
+        "file": "app/src/main/res/drawable-nodpi/ic_seek_forward.png"
+      }
+    },
+    "settings": {
+      "usage": "Cài đặt",
+      "outline": {
+        "id": "4511GGVppfIx",
+        "name": "Settings",
+        "commonName": "settings",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/4511GGVppfIx/settings",
+        "assetUrl": "https://img.icons8.com/?id=4511GGVppfIx&format=png&size=96",
+        "sha256": "0b217428334cef4c6016693edc0c905ecc6da3f12cc8c38f35ea0671e719816d",
+        "resource": "ic_settings",
+        "file": "app/src/main/res/drawable-nodpi/ic_settings.png"
+      },
+      "filled": {
+        "id": "Zydyx4gBcOrY",
+        "name": "Settings",
+        "commonName": "settings",
+        "platform": "fluent-systems-filled",
+        "sourceUrl": "https://icons8.com/icon/Zydyx4gBcOrY/settings",
+        "assetUrl": "https://img.icons8.com/?id=Zydyx4gBcOrY&format=png&size=96",
+        "sha256": "a1950294587846ba6d34bd4642341f29c702b1c81e4d240dbc5c7f861dbfd3b2",
+        "resource": "ic_settings_filled",
+        "file": "app/src/main/res/drawable-nodpi/ic_settings_filled.png"
+      }
+    },
+    "share": {
+      "usage": "Chia sẻ",
+      "outline": {
+        "id": "TDCU7KRViM2Q",
+        "name": "Share",
+        "commonName": "share",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/TDCU7KRViM2Q/share",
+        "assetUrl": "https://img.icons8.com/?id=TDCU7KRViM2Q&format=png&size=96",
+        "sha256": "c4d85967c18ee63e7476f87094b9c2d8f46cc367783c7a6bd3eb69632defe07c",
+        "resource": "ic_share",
+        "file": "app/src/main/res/drawable-nodpi/ic_share.png"
+      }
+    },
+    "shelf": {
+      "usage": "Danh mục phim",
+      "outline": {
+        "id": "okbHmQNAMZbY",
+        "name": "Clapperboard",
+        "commonName": "clapperboard",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/okbHmQNAMZbY/clapperboard",
+        "assetUrl": "https://img.icons8.com/?id=okbHmQNAMZbY&format=png&size=96",
+        "sha256": "7d5868916518dbe7f61822806e905d0c08d6c3554bd423c99ad0528836aa0e60",
+        "resource": "ic_shelf",
+        "file": "app/src/main/res/drawable-nodpi/ic_shelf.png"
+      }
+    },
+    "storage": {
+      "usage": "Lưu trữ",
+      "outline": {
+        "id": "wQMFY84hdev9",
+        "name": "HDD",
+        "commonName": "hdd",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/wQMFY84hdev9/hdd",
+        "assetUrl": "https://img.icons8.com/?id=wQMFY84hdev9&format=png&size=96",
+        "sha256": "4d8aec79a19c69643ab61290b388f52b74351a895a2e628c6455045d7cd04c06",
+        "resource": "ic_storage",
+        "file": "app/src/main/res/drawable-nodpi/ic_storage.png"
+      }
+    },
+    "subtitles": {
+      "usage": "Phụ đề",
+      "outline": {
+        "id": "8dpn8wexeBHc",
+        "name": "Subtitles",
+        "commonName": "subtitles",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/8dpn8wexeBHc/subtitles",
+        "assetUrl": "https://img.icons8.com/?id=8dpn8wexeBHc&format=png&size=96",
+        "sha256": "2d7172bf8dec963ce0096e7c519c77ef5d8c685f861958aa1a4a71ac01c149f7",
+        "resource": "ic_subtitles",
+        "file": "app/src/main/res/drawable-nodpi/ic_subtitles.png"
+      }
+    },
+    "trash": {
+      "usage": "Xóa",
+      "outline": {
+        "id": "nerFBdXcYDve",
+        "name": "Trash",
+        "commonName": "trash",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/nerFBdXcYDve/trash",
+        "assetUrl": "https://img.icons8.com/?id=nerFBdXcYDve&format=png&size=96",
+        "sha256": "fad7d1731fc45bc24575756d3c73922e5e1adf53f39cb0c83c172030b7cf70c1",
+        "resource": "ic_trash",
+        "file": "app/src/main/res/drawable-nodpi/ic_trash.png"
+      }
+    },
+    "unlock": {
+      "usage": "Mở khóa",
+      "outline": {
+        "id": "mVo7XYRsVjnm",
+        "name": "Padlock",
+        "commonName": "unlock",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/mVo7XYRsVjnm/unlock",
+        "assetUrl": "https://img.icons8.com/?id=mVo7XYRsVjnm&format=png&size=96",
+        "sha256": "4108585775bfe40e2e18bf7aeb4e025303b6aeeb247d5e88661449068144e4b5",
+        "resource": "ic_unlock",
+        "file": "app/src/main/res/drawable-nodpi/ic_unlock.png"
+      }
+    },
+    "volume": {
+      "usage": "Âm lượng",
+      "outline": {
+        "id": "iWO20ZvCeU53",
+        "name": "Audio",
+        "commonName": "high-volume",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/iWO20ZvCeU53/high-volume",
+        "assetUrl": "https://img.icons8.com/?id=iWO20ZvCeU53&format=png&size=96",
+        "sha256": "50e17d7d7c73ef667b1f9734e2b3b6717a4e12ec50eb05b0e06ba33e222bfe37",
+        "resource": "ic_volume",
+        "file": "app/src/main/res/drawable-nodpi/ic_volume.png"
+      }
+    },
+    "volume_off": {
+      "usage": "Tắt tiếng",
+      "outline": {
+        "id": "R7hT1LS48SSp",
+        "name": "Mute",
+        "commonName": "mute",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/R7hT1LS48SSp/mute",
+        "assetUrl": "https://img.icons8.com/?id=R7hT1LS48SSp&format=png&size=96",
+        "sha256": "96456773f1c92f409616da3f7c9a65dc7d200187075709a2a036ca5584cd747f",
+        "resource": "ic_volume_off",
+        "file": "app/src/main/res/drawable-nodpi/ic_volume_off.png"
+      }
+    },
+    "warning": {
+      "usage": "Cảnh báo",
+      "outline": {
+        "id": "sWOXMMdMXpBD",
+        "name": "Error",
+        "commonName": "error",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/sWOXMMdMXpBD/error",
+        "assetUrl": "https://img.icons8.com/?id=sWOXMMdMXpBD&format=png&size=96",
+        "sha256": "501973dc4f1efebc33a5e85b8e31193cc35e3d7cf3ee59a6620bcb5fc615d46d",
+        "resource": "ic_warning",
+        "file": "app/src/main/res/drawable-nodpi/ic_warning.png"
+      }
+    },
+    "grid": {
+      "usage": "Lưới tập phim",
+      "outline": {
+        "id": "jLGlCGQS1SFr",
+        "name": "Grid",
+        "commonName": "grid",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/jLGlCGQS1SFr/grid",
+        "assetUrl": "https://img.icons8.com/?id=jLGlCGQS1SFr&format=png&size=96",
+        "sha256": "ed3bc0b7428efdc64d0b21a994104236441936e6dced23c4220e61fafef53133",
+        "resource": "ic_grid",
+        "file": "app/src/main/res/drawable-nodpi/ic_grid.png"
+      },
+      "filled": {
+        "id": "i5awsrw7V2Qr",
+        "name": "Grid",
+        "commonName": "grid",
+        "platform": "fluent-systems-filled",
+        "sourceUrl": "https://icons8.com/icon/i5awsrw7V2Qr/grid",
+        "assetUrl": "https://img.icons8.com/?id=i5awsrw7V2Qr&format=png&size=96",
+        "sha256": "79735a47094951233c713311349f8b63934d09a70933c9fc45fd3b282e62b29c",
+        "resource": "ic_grid_filled",
+        "file": "app/src/main/res/drawable-nodpi/ic_grid_filled.png"
+      }
+    },
+    "list": {
+      "usage": "Danh sách tập phim",
+      "outline": {
+        "id": "vbJJXz1oQW46",
+        "name": "Bulleted List",
+        "commonName": "bulleted-list",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/vbJJXz1oQW46/bulleted-list",
+        "assetUrl": "https://img.icons8.com/?id=vbJJXz1oQW46&format=png&size=96",
+        "sha256": "c91403abdb4c2e8ac7c570630eea6246829631df7dd0accf06594aaf3bd76a25",
+        "resource": "ic_list",
+        "file": "app/src/main/res/drawable-nodpi/ic_list.png"
+      },
+      "filled": {
+        "id": "WzOqwn30K5AK",
+        "name": "Bulleted List",
+        "commonName": "bulleted-list",
+        "platform": "fluent-systems-filled",
+        "sourceUrl": "https://icons8.com/icon/WzOqwn30K5AK/bulleted-list",
+        "assetUrl": "https://img.icons8.com/?id=WzOqwn30K5AK&format=png&size=96",
+        "sha256": "8c46cf761ab3e4f9fd70172b18f849aa583651a0f1fc6500a4236ebcde86092b",
+        "resource": "ic_list_filled",
+        "file": "app/src/main/res/drawable-nodpi/ic_list_filled.png"
+      }
+    },
+    "more": {
+      "usage": "Tùy chọn lịch sử",
+      "outline": {
+        "id": "8xJVtjb4kB9s",
+        "name": "Ellipsis",
+        "commonName": "ellipsis",
+        "platform": "fluent-systems-regular",
+        "sourceUrl": "https://icons8.com/icon/8xJVtjb4kB9s/ellipsis",
+        "assetUrl": "https://img.icons8.com/?id=8xJVtjb4kB9s&format=png&size=96",
+        "sha256": "6a2a052cc98370fa9982929e3feb36fbdaf1b50a71d5be6dda93ac51e953b47b",
+        "resource": "ic_more",
+        "file": "app/src/main/res/drawable-nodpi/ic_more.png"
+      }
+    }
+  },
+  "selection": {
+    "selected": "outline",
+    "unselected": "filled when a companion exists"
+  }
+}

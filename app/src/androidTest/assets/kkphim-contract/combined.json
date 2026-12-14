@@ -1,0 +1,211 @@
+{
+  "status": "success",
+  "message": "",
+  "data": {
+    "breadCrumb": [
+      {
+        "name": "Tìm kiếm từ khóa: avengers - Trang 2",
+        "isCurrent": true,
+        "position": 2
+      }
+    ],
+    "titlePage": "Tìm kiếm từ khóa: avengers",
+    "items": [
+      {
+        "tmdb": {
+          "id": null,
+          "type": null,
+          "season": null,
+          "vote_average": 0,
+          "vote_count": 0
+        },
+        "imdb": {
+          "id": null,
+          "vote_average": 0,
+          "vote_count": 0
+        },
+        "modified": {
+          "time": "2024-03-06T13:35:43.000Z"
+        },
+        "_id": "66abd1e4544beed37b65e72639d88850",
+        "name": "Chiến Binh Cổ Đại",
+        "slug": "chien-binh-co-dai",
+        "origin_name": "Avengers Grimm",
+        "alternative_names": [],
+        "type": "single",
+        "thumb_url": null,
+        "poster_url": "https://phimimg.com/upload/vod/20240220-1/1faf55d9fa1de32d4ee8abfab0fd6ea2.jpg",
+        "sub_docquyen": false,
+        "chieurap": false,
+        "time": "85 phút",
+        "episode_current": "Full",
+        "quality": "HD",
+        "lang": "Vietsub",
+        "lang_key": [
+          "vs"
+        ],
+        "year": 2015,
+        "category": [
+          {
+            "name": "Hành Động",
+            "slug": "hanh-dong",
+            "id": "9822be111d2ccc29c7172c78b8af8ff5"
+          },
+          {
+            "name": "Phiêu Lưu",
+            "slug": "phieu-luu",
+            "id": "66c78b23908113d478d8d85390a244b4"
+          }
+        ],
+        "country": [
+          {
+            "name": "Âu Mỹ",
+            "slug": "au-my",
+            "id": "74d9fa92f4dea9ecea8fc2233dc7921a"
+          }
+        ],
+        "last_episodes": [
+          {
+            "server_name": "Vietsub",
+            "is_ai": false,
+            "name": "Full"
+          }
+        ]
+      },
+      {
+        "tmdb": {
+          "id": "299536",
+          "type": "movie",
+          "season": null,
+          "vote_average": 8.2,
+          "vote_count": 32216
+        },
+        "imdb": {
+          "id": "tt4154756",
+          "vote_average": 8.4,
+          "vote_count": 1368739
+        },
+        "modified": {
+          "time": "2025-09-14T16:49:44.000Z"
+        },
+        "_id": "5ec829debe54b19a5f78d9a65b900a39",
+        "name": "Biệt Đội Siêu Anh Hùng 3: Cuộc Chiến Vô Cực",
+        "slug": "biet-doi-sieu-anh-hung-3-cuoc-chien-vo-cuc",
+        "origin_name": "Avengers: Infinity War",
+        "alternative_names": [
+          "Avengers: Infinity War Part I",
+          "Мстители: Война бесконечности. Часть 1",
+          "Kersytojai: Begalybes Karas. I dalis",
+          "Bosszúállók: Végtelen háború - I. rész",
+          "נוקמים 3: מלחמת האין-סוף",
+          "Avengers: Sonsuzluk Savaşı",
+          "Qasoskorlar 3: Adabiyat jangi",
+          "Avengers: Abadiyat jangi",
+          "Qasoskorlar: Cheksizlik urushi",
+          "Qasoskorlar: Cheksizlik jangi",
+          "Marvel Studios' Avengers: Infinity War",
+          "អ្នកចំបាំងអាវេនជឺ : សង្គ្រាមគ្មានដែនបញ្ចប់",
+          "마블 어벤져스: 인피니티 워",
+          "Avengers: Lufta e pafundësisë",
+          "Os Vingadores 3 - Guerra Infinita",
+          "Avengers 3: Cuộc Chiến Vô Cực",
+          "어벤져스 인피니티 워",
+          "어벤져스 3",
+          "Avengers: Nekonečná vojna",
+          "Avengers 3",
+          "Vengadores: Infinity War",
+          "avengers inifity war",
+          "Marvel's The Avengers 3 - Infinity War",
+          "Վրիժառուները։ Անվերջության պատերազմ",
+          "复仇者联盟3：无限战争",
+          "Avengers - Infinity War",
+          "المنتقمون الحرب الأبدية",
+          "Avengers: Infinity War"
+        ],
+        "type": "single",
+        "thumb_url": "https://phimimg.com/upload/vod/20250517-1/ce91513c3f6e12457edea803bdd583d3.jpg",
+        "poster_url": "https://phimimg.com/upload/vod/20250517-1/ea70303d55b86c6badee2a80b839a739.jpg",
+        "sub_docquyen": false,
+        "chieurap": true,
+        "time": "149 phút",
+        "episode_current": "Full",
+        "quality": "FHD",
+        "lang": "Vietsub + Thuyết Minh",
+        "lang_key": [
+          "vs",
+          "tm"
+        ],
+        "year": 2018,
+        "category": [
+          {
+            "name": "Phiêu Lưu",
+            "slug": "phieu-luu",
+            "id": "66c78b23908113d478d8d85390a244b4"
+          },
+          {
+            "name": "Hành Động",
+            "slug": "hanh-dong",
+            "id": "9822be111d2ccc29c7172c78b8af8ff5"
+          },
+          {
+            "name": "Khoa Học",
+            "slug": "khoa-hoc",
+            "id": "0bcf4077916678de9b48c89221fcf8ae"
+          },
+          {
+            "name": "Viễn Tưởng",
+            "slug": "vien-tuong",
+            "id": "68564911f00849030f9c9c144ea1b931"
+          }
+        ],
+        "country": [
+          {
+            "name": "Âu Mỹ",
+            "slug": "au-my",
+            "id": "74d9fa92f4dea9ecea8fc2233dc7921a"
+          }
+        ],
+        "last_episodes": [
+          {
+            "server_name": "Vietsub",
+            "is_ai": false,
+            "name": "Full"
+          },
+          {
+            "server_name": "Thuyết Minh",
+            "is_ai": false,
+            "name": "Full"
+          }
+        ]
+      }
+    ],
+    "params": {
+      "type_slug": "tim-kiem",
+      "keyword": "avengers",
+      "filterCategory": [
+        "hanh-dong"
+      ],
+      "filterCountry": [
+        "au-my"
+      ],
+      "filterYear": [
+        "2008,2025"
+      ],
+      "filterType": [
+        "vietsub"
+      ],
+      "sortField": "year",
+      "sortType": "asc",
+      "includeUnpublished": false,
+      "pagination": {
+        "totalItems": 8,
+        "totalItemsPerPage": 2,
+        "currentPage": 2,
+        "totalPages": 4
+      }
+    },
+    "type_list": "",
+    "APP_DOMAIN_FRONTEND": "https://kkphim2.com",
+    "APP_DOMAIN_CDN_IMAGE": "https://phimimg.com"
+  }
+}

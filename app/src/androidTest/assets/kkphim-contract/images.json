@@ -1,0 +1,246 @@
+{
+  "success": true,
+  "message": "success",
+  "status_code": 200,
+  "data": {
+    "tmdb_id": 220542,
+    "tmdb_type": "tv",
+    "tmdb_season": 3,
+    "ophim_id": null,
+    "slug": "duoc-su-tu-su-phan-3",
+    "imdb_id": "tt26743760",
+    "image_sizes": {
+      "backdrop": {
+        "original": "https://image.tmdb.org/t/p/original",
+        "w1280": "https://image.tmdb.org/t/p/w1280",
+        "w300": "https://image.tmdb.org/t/p/w300",
+        "w780": "https://image.tmdb.org/t/p/w780"
+      },
+      "poster": {
+        "original": "https://image.tmdb.org/t/p/original",
+        "w154": "https://image.tmdb.org/t/p/w154",
+        "w185": "https://image.tmdb.org/t/p/w185",
+        "w342": "https://image.tmdb.org/t/p/w342",
+        "w500": "https://image.tmdb.org/t/p/w500",
+        "w780": "https://image.tmdb.org/t/p/w780",
+        "w92": "https://image.tmdb.org/t/p/w92"
+      }
+    },
+    "images": [
+      {
+        "width": 3840,
+        "height": 2160,
+        "aspect_ratio": 1.778,
+        "type": "backdrop",
+        "file_path": "/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg"
+      },
+      {
+        "width": 1672,
+        "height": 941,
+        "aspect_ratio": 1.777,
+        "type": "backdrop",
+        "file_path": "/4kR7cOsf6r86nrHL9UHzxgoQXAz.jpg"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "aspect_ratio": 1.778,
+        "type": "backdrop",
+        "file_path": "/yPmfhkHhjWR5VEg0QcUXVYjaiNn.jpg"
+      },
+      {
+        "width": 3840,
+        "height": 2160,
+        "aspect_ratio": 1.778,
+        "type": "backdrop",
+        "file_path": "/lJuQBW4w1x6NgD514xDPqZ2Lbpz.jpg"
+      },
+      {
+        "width": 3840,
+        "height": 2160,
+        "aspect_ratio": 1.778,
+        "type": "backdrop",
+        "file_path": "/ASAtJGXmOE99YoAH0ZkF8rBNrF.jpg"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "aspect_ratio": 1.778,
+        "type": "backdrop",
+        "file_path": "/dfQtPf0lw9C1MWYFMJseM5RZI6P.jpg"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "aspect_ratio": 1.778,
+        "type": "backdrop",
+        "file_path": "/dgu9KPcgm3cGkB1UNrjrjDHFO6t.jpg"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "aspect_ratio": 1.778,
+        "type": "backdrop",
+        "file_path": "/gWXOBY0qF5LON44GtpyaDPFsCF0.jpg"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "aspect_ratio": 1.778,
+        "type": "backdrop",
+        "file_path": "/yUEEqQrbHioO4ziBkr54Nrr0OtJ.jpg"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "aspect_ratio": 1.778,
+        "type": "backdrop",
+        "file_path": "/4peFkmiN54ipCwDhXUraFBoJYTf.jpg"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "aspect_ratio": 1.778,
+        "type": "backdrop",
+        "file_path": "/u62B2HccCfQ5lgSHVFM9cJpwsGn.jpg"
+      },
+      {
+        "width": 1598,
+        "height": 899,
+        "aspect_ratio": 1.778,
+        "type": "backdrop",
+        "file_path": "/26yESLm78tnCxoooRrYc0w4A3FN.jpg"
+      },
+      {
+        "width": 1598,
+        "height": 899,
+        "aspect_ratio": 1.778,
+        "type": "backdrop",
+        "file_path": "/jpCGMORISbL9FQyiCgg4owb1gdm.jpg"
+      },
+      {
+        "width": 1598,
+        "height": 899,
+        "aspect_ratio": 1.778,
+        "type": "backdrop",
+        "file_path": "/wWequvPS7UKhwKVsYiVDGcn3sqb.jpg"
+      },
+      {
+        "width": 3836,
+        "height": 2157,
+        "aspect_ratio": 1.778,
+        "type": "backdrop",
+        "file_path": "/f7bkHYEzdpH9ceGtuOfrQEpcpCA.jpg"
+      },
+      {
+        "width": 3840,
+        "height": 2160,
+        "aspect_ratio": 1.778,
+        "type": "backdrop",
+        "file_path": "/9AGgcHEHGDB1VHqP5qLEAeUrdjh.jpg"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "aspect_ratio": 1.778,
+        "type": "backdrop",
+        "file_path": "/uDdut2pbpX8NJsHF7MsCu6ipy4F.jpg"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "aspect_ratio": 1.778,
+        "type": "backdrop",
+        "file_path": "/piBnwusl3VrdOPp5jkvfDJqrBsq.jpg"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "aspect_ratio": 1.778,
+        "type": "backdrop",
+        "file_path": "/nrOYH3a88LAD4ICUJ53bxKcH9cA.jpg"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "aspect_ratio": 1.778,
+        "type": "backdrop",
+        "file_path": "/3STp5pdUZVHGpSyoaqlORgj1TTh.jpg"
+      },
+      {
+        "width": 2000,
+        "height": 3000,
+        "aspect_ratio": 0.667,
+        "type": "poster",
+        "file_path": "/tKZeL5kDZbOo8ao1szJZuZT0kqO.jpg"
+      },
+      {
+        "width": 2000,
+        "height": 3000,
+        "aspect_ratio": 0.667,
+        "type": "poster",
+        "file_path": "/dCJ0OyPQfRvsgP5IvlgT0zoE6bc.jpg"
+      },
+      {
+        "width": 2000,
+        "height": 3000,
+        "aspect_ratio": 0.667,
+        "type": "poster",
+        "file_path": "/94d2rSikpo3sRfkEMDo4RDLj0Wd.jpg"
+      },
+      {
+        "width": 2000,
+        "height": 3000,
+        "aspect_ratio": 0.667,
+        "type": "poster",
+        "file_path": "/8HJzdLwQ0zxF7292vpETcg7uBox.jpg"
+      },
+      {
+        "width": 2000,
+        "height": 3000,
+        "aspect_ratio": 0.667,
+        "type": "poster",
+        "file_path": "/4UnEFWpqflXKKVW6Xm023r9pTvB.jpg"
+      },
+      {
+        "width": 2000,
+        "height": 3000,
+        "aspect_ratio": 0.667,
+        "type": "poster",
+        "file_path": "/sJZcy8QsOPuRPiCfoCWVB3r9Ohg.jpg",
+        "iso_639_1": "en"
+      },
+      {
+        "width": 2000,
+        "height": 3000,
+        "aspect_ratio": 0.667,
+        "type": "poster",
+        "file_path": "/e3ojpANrFnmJCyeBNTinYwyBCIN.jpg",
+        "iso_639_1": "en"
+      },
+      {
+        "width": 2000,
+        "height": 3000,
+        "aspect_ratio": 0.667,
+        "type": "poster",
+        "file_path": "/zTEXrA1bCWdIefcIbnvICGqDJvX.jpg",
+        "iso_639_1": "en"
+      },
+      {
+        "width": 1600,
+        "height": 2400,
+        "aspect_ratio": 0.667,
+        "type": "poster",
+        "file_path": "/m8pPKoX1hQMDCtCeTt9HlUNupX8.jpg"
+      },
+      {
+        "width": 2000,
+        "height": 3000,
+        "aspect_ratio": 0.667,
+        "type": "poster",
+        "file_path": "/p6biowIL0kGP3ZlJqDoKvOYcidU.jpg",
+        "iso_639_1": "en"
+      }
+    ]
+  }
+}

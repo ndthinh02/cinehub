@@ -1,0 +1,188 @@
+{
+  "status": "success",
+  "message": "",
+  "data": {
+    "breadCrumb": [
+      {
+        "name": "Hoạt Hình",
+        "slug": "/danh-sach/hoat-hinh",
+        "position": 1
+      },
+      {
+        "name": "Nhật Bản",
+        "slug": "/quoc-gia/nhat-ban",
+        "position": 2
+      },
+      {
+        "name": "Hoạt Hình",
+        "slug": "/the-loai/hoat-hinh",
+        "position": 3
+      },
+      {
+        "name": "Dược Sư Tự Sự (Phần 3)",
+        "isCurrent": true,
+        "position": 4
+      }
+    ],
+    "params": {
+      "slug": "duoc-su-tu-su-phan-3",
+      "includeUnpublished": false
+    },
+    "item": {
+      "tmdb": {
+        "id": "220542",
+        "type": "tv",
+        "season": 3,
+        "vote_average": 8.6,
+        "vote_count": 651
+      },
+      "imdb": {
+        "id": "tt26743760",
+        "vote_average": 8.6,
+        "vote_count": 22416
+      },
+      "created": {
+        "time": "2026-10-04T10:19:56.000Z"
+      },
+      "modified": {
+        "time": "2026-12-09T20:46:57.000Z"
+      },
+      "_id": "f1866ba310e552c4ce66dabd2a92617b",
+      "name": "Dược Sư Tự Sự (Phần 3)",
+      "slug": "duoc-su-tu-su-phan-3",
+      "origin_name": "The Apothecary Diaries (Season 3)",
+      "alternative_names": [
+        "Diários de uma Apotecária",
+        "药屋少女的呢喃",
+        "Zápisky lékárnice",
+        "Deníky Apatykářky",
+        "Les Carnets de l'apothicaire",
+        "The Apothecary Diaries",
+        "药师少女的独语",
+        "خاطرات داروساز",
+        "خاطرات پزشک دختر",
+        "خاطرات دختر داروساز",
+        "Kusuriya no Hitorigoto",
+        "Kusuriya no Hitorigoto 2nd Season",
+        "薬屋のひとりごと(第3期)",
+        "Записки аптекаря",
+        "Монолог фармацевта",
+        "Монолог травниці",
+        "Щоденник аптекарки",
+        "Apothecary's Soliloquy",
+        "薬屋のひとりごと"
+      ],
+      "type": "hoathinh",
+      "status": "ongoing",
+      "thumb_url": "https://phimimg.com/uploads/movies/20261004/duoc-su-tu-su-phan-3-thumb.webp",
+      "poster_url": "https://phimimg.com/uploads/movies/20261004/duoc-su-tu-su-phan-3-poster.webp",
+      "is_copyright": false,
+      "sub_docquyen": false,
+      "chieurap": false,
+      "is_published": true,
+      "time": "23 phút/tập",
+      "episode_current": "Tập 9",
+      "episode_total": 24,
+      "quality": "FHD",
+      "lang": "Vietsub",
+      "lang_key": [
+        "vs"
+      ],
+      "notify": "",
+      "showtimes": "",
+      "year": 2026,
+      "view": 546,
+      "actor": [
+        "Aoi Yuuki",
+        "Takeo Otsuka",
+        "Katsuyuki Konishi"
+      ],
+      "director": [
+        "Đang cập nhật"
+      ],
+      "category": [
+        {
+          "id": "d9983d88d8929b1d9f767884e2999e27",
+          "name": "Hoạt Hình",
+          "slug": "hoat-hinh"
+        },
+        {
+          "id": "37a7b38b6184a5ebd3c43015aa20709d",
+          "name": "Chính Kịch",
+          "slug": "chinh-kich"
+        },
+        {
+          "id": "2fb53017b3be83cd754a08adab3e916c",
+          "name": "Bí Ẩn",
+          "slug": "bi-an"
+        },
+        {
+          "id": "a7b065b92ad356387ef2e075dee66529",
+          "name": "Tâm Lý",
+          "slug": "tam-ly"
+        }
+      ],
+      "country": [
+        {
+          "id": "d4097fbffa8f7149a61281437171eb83",
+          "name": "Nhật Bản",
+          "slug": "nhat-ban"
+        }
+      ],
+      "episodes": [
+        {
+          "server_name": "Vietsub",
+          "is_ai": false,
+          "server_data": [
+            {
+              "name": "Tập 01",
+              "slug": "tap-01",
+              "filename": "Dược Sư Tự Sự (Phần 3) - The Apothecary Diaries (Season 3) - 2026 - 1080p - Vietsub - Tập 01"
+            },
+            {
+              "name": "Tập 02",
+              "slug": "tap-02",
+              "filename": "Dược sư tự sự_S03E02"
+            },
+            {
+              "name": "Tập 03",
+              "slug": "tap-03",
+              "filename": "Dược sư tự sự_S03E03"
+            },
+            {
+              "name": "Tập 04",
+              "slug": "tap-04",
+              "filename": "Dược sư tự sự_S03E04"
+            },
+            {
+              "name": "Tập 05",
+              "slug": "tap-05",
+              "filename": "Dược sư tự sự_S03E05"
+            },
+            {
+              "name": "Tập 06",
+              "slug": "tap-06",
+              "filename": "Dược sư tự sự_S03E06"
+            },
+            {
+              "name": "Tập 07",
+              "slug": "tap-07",
+              "filename": "Dược sư tự sự_S03E07"
+            },
+            {
+              "name": "Tập 08",
+              "slug": "tap-08",
+              "filename": "Dược sư tự sự_S03E08"
+            },
+            {
+              "name": "Tập 09",
+              "slug": "tap-09",
+              "filename": "Dược sư tự sự_S03E09"
+            }
+          ]
+        }
+      ]
+    },
+    "APP_DOMAIN_CDN_IMAGE": "https://phimimg.com"
+  }
+}

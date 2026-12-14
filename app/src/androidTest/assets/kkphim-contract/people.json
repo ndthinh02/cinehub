@@ -1,0 +1,105 @@
+{
+  "success": true,
+  "message": "success",
+  "status_code": 200,
+  "data": {
+    "tmdb_id": 220542,
+    "tmdb_type": "tv",
+    "tmdb_season": 3,
+    "ophim_id": null,
+    "slug": "duoc-su-tu-su-phan-3",
+    "imdb_id": "tt26743760",
+    "profile_sizes": {
+      "h632": "https://image.tmdb.org/t/p/h632",
+      "original": "https://image.tmdb.org/t/p/original",
+      "w185": "https://image.tmdb.org/t/p/w185",
+      "w45": "https://image.tmdb.org/t/p/w45"
+    },
+    "peoples": [
+      {
+        "tmdb_people_id": 3460043,
+        "adult": false,
+        "gender": 2,
+        "gender_name": "Male",
+        "name": "Hideki Kama",
+        "original_name": "釜秀樹",
+        "character": "",
+        "known_for_department": "Production",
+        "profile_path": "/m9B6bqQpHu8uNYQMJFvup2MsXDQ.jpg",
+        "also_known_as": null
+      },
+      {
+        "tmdb_people_id": 2044642,
+        "adult": false,
+        "gender": 2,
+        "gender_name": "Male",
+        "name": "Keiji Ota",
+        "original_name": "大田圭二",
+        "character": "",
+        "known_for_department": "Production",
+        "profile_path": "/15NZaRqZHSguv6wF2SvuFoYlkiO.jpg",
+        "also_known_as": null
+      },
+      {
+        "tmdb_people_id": 2814144,
+        "adult": false,
+        "gender": 2,
+        "gender_name": "Male",
+        "name": "Atsushi Takahashi",
+        "original_name": "高橋敦司",
+        "character": "",
+        "known_for_department": "Production",
+        "profile_path": "",
+        "also_known_as": null
+      },
+      {
+        "tmdb_people_id": 2800859,
+        "adult": false,
+        "gender": 2,
+        "gender_name": "Male",
+        "name": "Kazutaka Yamanaka",
+        "original_name": "山中一孝",
+        "character": "",
+        "known_for_department": "Production",
+        "profile_path": "/gxhxxNEoUDUeYA7LxM0rypdjbWX.jpg",
+        "also_known_as": null
+      },
+      {
+        "tmdb_people_id": 936275,
+        "adult": false,
+        "gender": 1,
+        "gender_name": "Female",
+        "name": "Aoi Yuuki",
+        "original_name": "悠木碧",
+        "character": "Maomao (voice)",
+        "known_for_department": "Acting",
+        "profile_path": "/a5Mkd66GV1l3c9bZZtnvjUf33T2.jpg",
+        "also_known_as": null
+      },
+      {
+        "tmdb_people_id": 1279666,
+        "adult": false,
+        "gender": 2,
+        "gender_name": "Male",
+        "name": "Takeo Otsuka",
+        "original_name": "大塚剛央",
+        "character": "Jinshi (voice)",
+        "known_for_department": "Acting",
+        "profile_path": "/wqeAMR0HOGUPBXz0TCNxDR51cQy.jpg",
+        "also_known_as": null
+      },
+      {
+        "tmdb_people_id": 24647,
+        "adult": false,
+        "gender": 2,
+        "gender_name": "Male",
+        "name": "Katsuyuki Konishi",
+        "original_name": "小西克幸",
+        "character": "Gaoshun (voice)",
+        "known_for_department": "Acting",
+        "profile_path": "/nYM5cH6U7cp4x9dIzW0enmEKmeV.jpg",
+        "also_known_as": null
+      }
+    ]
+  }
+}

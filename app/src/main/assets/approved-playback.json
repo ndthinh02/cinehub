@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "titles": {
+    "open-blender-sintel-2010": {
+      "movie": {
+        "id": "blender-durian-sintel-2010-1024",
+        "format": "mp4",
+        "url": "https://www.peach.themazzone.com/durian/movies/sintel-1024-surround.mp4",
+        "license": "https://durian.blender.org/sharing/",
+        "attribution": "© Blender Foundation / durian.blender.org · CC BY 3.0"
+      }
+    },
+    "open-blender-elephants-dream-2006": {
+      "movie": {
+        "id": "blender-orange-elephants-dream-2006-archive",
+        "format": "mp4",
+        "url": "https://archive.org/download/ElephantsDream/ed_1024_512kb.mp4",
+        "license": "https://orange.blender.org/page/2/",
+        "attribution": "© Blender Foundation / Netherlands Media Art Institute · CC BY 2.5"
+      }
+    },
+    "open-blender-big-buck-bunny-2008": {
+      "movie": {
+        "id": "blender-peach-320x180-v1",
+        "format": "mp4",
+        "url": "https://storage.googleapis.com/exoplayer-test-media-0/BigBuckBunny_320x180.mp4",
+        "license": "https://peach.blender.org/about/",
+        "attribution": "© 2008 Blender Foundation / www.bigbuckbunny.org"
+      }
+    }
+  }
+}

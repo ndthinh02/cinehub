@@ -1,0 +1,95 @@
+{
+  "success": true,
+  "message": "success",
+  "status_code": 200,
+  "data": {
+    "tmdb_id": 220542,
+    "tmdb_type": "tv",
+    "tmdb_season": 3,
+    "ophim_id": null,
+    "slug": "duoc-su-tu-su-phan-3",
+    "imdb_id": "tt26743760",
+    "keywords": [
+      {
+        "tmdb_keyword_id": null,
+        "name": "detective",
+        "name_vn": "detective"
+      },
+      {
+        "tmdb_keyword_id": null,
+        "name": "affectation",
+        "name_vn": "affectation"
+      },
+      {
+        "tmdb_keyword_id": null,
+        "name": "work",
+        "name_vn": "work"
+      },
+      {
+        "tmdb_keyword_id": null,
+        "name": "politics",
+        "name_vn": "politics"
+      },
+      {
+        "tmdb_keyword_id": null,
+        "name": "female protagonist",
+        "name_vn": "female protagonist"
+      },
+      {
+        "tmdb_keyword_id": null,
+        "name": "maid",
+        "name_vn": "maid"
+      },
+      {
+        "tmdb_keyword_id": null,
+        "name": "historical",
+        "name_vn": "historical"
+      },
+      {
+        "tmdb_keyword_id": null,
+        "name": "royal court",
+        "name_vn": "royal court"
+      },
+      {
+        "tmdb_keyword_id": null,
+        "name": "lady in waiting",
+        "name_vn": "lady in waiting"
+      },
+      {
+        "tmdb_keyword_id": null,
+        "name": "anime",
+        "name_vn": "anime"
+      },
+      {
+        "tmdb_keyword_id": null,
+        "name": "medical",
+        "name_vn": "medical"
+      },
+      {
+        "tmdb_keyword_id": null,
+        "name": "ancient china",
+        "name_vn": "ancient china"
+      },
+      {
+        "tmdb_keyword_id": null,
+        "name": "critical",
+        "name_vn": "critical"
+      },
+      {
+        "tmdb_keyword_id": null,
+        "name": "based on light novel",
+        "name_vn": "based on light novel"
+      },
+      {
+        "tmdb_keyword_id": null,
+        "name": "amused",
+        "name_vn": "amused"
+      },
+      {
+        "tmdb_keyword_id": null,
+        "name": "audacious",
+        "name_vn": "audacious"
+      }
+    ]
+  }
+}

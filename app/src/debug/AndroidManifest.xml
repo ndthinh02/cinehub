@@ -1,0 +1,10 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <activity android:name=".ShaderLabActivity" android:exported="false" android:label="Shader Lab" />
+        <activity android:name=".v3.V3Activity" android:exported="true" android:label="CineHub V3"
+            android:icon="@drawable/v3_launcher" android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+            android:enableOnBackInvokedCallback="true" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".mochy.MochyRebuildActivity" android:exported="true" android:label="CineHub Rebuild"
+            android:icon="@drawable/v3_launcher" android:enableOnBackInvokedCallback="true" android:windowSoftInputMode="adjustResize" />
+    </application>
+</manifest>
